@@ -114,6 +114,10 @@ For an item of displayType "BUTTON" the MenuItem properties are used as:
 
 An item of type "INPUT" adds a text field to the navbar. The text field can have an optional button grouped next to it when the inputButtonText or iconName (or both) property is set. 
 
+Example:
+
+![Input](navbar/images/image02.png)
+
 For an item of displayType "INPUT" the MenuItem properties are used as:
 
 | Property   | Usage
@@ -130,7 +134,9 @@ For an item of displayType "INPUT" the MenuItem properties are used as:
 
 An item of type "INPUT_GROUP" behaves the same as [INPUT](#display-type-input) except that the field is rendered along with optional button as an inputgroup. There is no spacing between the field and the button.
 
+Example:
 
+![Input](navbar/images/image03.png)
 
 ## SubMenuItem type
 
