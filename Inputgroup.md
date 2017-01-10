@@ -88,6 +88,6 @@ AddOn is a component specific javascript type with the following properties:
 | :----- |:------| :--------------------| :---------- |
 | AddOn(#addon-type) | addOnToAdd | The AddOn to add | Required |
 
-**Returns** 
+**Returns** (#addon-type)
 
-Adds the given AddOn(#addon-type) to the component.
+Adds the given [AddOn](#addon-type) to the component.
