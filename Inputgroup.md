@@ -69,7 +69,6 @@ AddOn is a component specific javascript type with the following properties:
 
 # Inputgroup API
 
-# Sidenav API
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [addAddOn](#addAddOn) | addOn:[AddOn](#addon-type) | | Adds an add-on text to the component. |
@@ -91,3 +90,61 @@ AddOn is a component specific javascript type with the following properties:
 **Returns** void
 
 Adds the given [AddOn](#addon-type) to the component.
+
+## addAddOnButton
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [AddOnButton](#addonbutton-type) | addOnButtonToAdd | The [AddOnButton](#addonbutton-type) to add | Required |
+
+**Returns** void
+
+Adds the given [AddOnButton](#addonbutton-type) to the component.
+
+## clearAddOnButtons
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+
+**Returns** void
+
+Removes all add-on buttons from the component.
+
+## clearAddOns
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+
+**Returns** void
+
+Removes all add-on texts from the component.
+
+## setAddOns
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [AddOn[]](#addon-type) | addOns | The [AddOns](#addon-type) to add | Required |
+
+**Returns** void
+
+Sets all add-on texts of the component.
+
+## setAddOnButtons
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [AddOnButton[]](#addonbutton-type) | addOnButtons | The [AddOnButton](#addonbutton-type) to add | Required |
+
+**Returns** void
+
+Sets all add-on buttons of the component.
