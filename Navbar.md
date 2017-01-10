@@ -15,6 +15,8 @@ A Navbar is a simple navigation bar that offers
 
 One of the two bars is aligned to the left, the other to the right. Either one or both can be set.
 
+Each item in the bar is a [MenuItem](#menuitem-type) javascript object with a position ("LEFT" or "RIGHT") and a displayType ("MENU_ITEM", "TEXT", "BUTTON", "INPUT", "INPUT_GROUP") that controls how the single entry is displayed. Depending on the displayType a MenuItem's properties can have component specific meaning (for example the text property is used as placeholder text for an input field).
+
 Table of contents
 * [Navbar properties](#navbar-properties)
  * [MenuItem type](#menuitem-type)
