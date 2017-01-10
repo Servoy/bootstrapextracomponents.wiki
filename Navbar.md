@@ -178,7 +178,7 @@ SubMenuItem is a custom type of the Navbar component describing an entry of a su
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onMenuItemClicked | event:JSEvent, menuItem:[MenuItem](#menuitem) | | Method that will be called if the item is clicked on (MENU_ITEM, BUTTON), a submenu is selected (MENU_ITEM with subMenuItems) or the user hits enter, leaves the field or clicks the optional button (INPUT, INPUT_GROUP). This method is only called when the menu item itself has no onAction method assigned.
+| onMenuItemClicked | event:JSEvent, menuItem:[MenuItem](#menuitem-type) | | Method that will be called if the item is clicked on (MENU_ITEM, BUTTON), a submenu is selected (MENU_ITEM with subMenuItems) or the user hits enter, leaves the field or clicks the optional button (INPUT, INPUT_GROUP). This method is only called when the menu item itself has no onAction method assigned.
 
 # Navbar API
 
