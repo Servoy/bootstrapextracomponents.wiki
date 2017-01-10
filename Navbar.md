@@ -69,6 +69,20 @@ MenuItem is a custom type of the Navbar component describing an entry in the nav
 
 ### Display type MenuItem
 
+Simple clickable entry in the navbar.
+
+Example with just the text:
+
+![MenuItem Text](navbar/images/image07.png)
+
+Example with icon and submenus:
+
+![MenuItem Dropdown](navbar/images/image08.png)
+
+Example of an opened submenu:
+
+![MenuItem Dropdown opened](navbar/images/image06.png)
+
 For an item of displayType "MENU_ITEM" the MenuItem properties are used as:
 
 | Property   | Usage
@@ -83,6 +97,10 @@ For an item of displayType "MENU_ITEM" the MenuItem properties are used as:
 
 ### Display type Text
 
+Plain text show in the bar:
+
+![Text](navbar/images/image05.png)
+
 For an item of displayType "TEXT" the MenuItem properties are used as:
 
 | Property   | Usage
@@ -96,6 +114,12 @@ For an item of displayType "TEXT" the MenuItem properties are used as:
 | onAction | not fired | 
 
 ### Display type Button
+
+A normal button.
+
+Example with text "Button", iconName "glyphicon glyphicon-camera" and styleClass "btn-primary":
+
+![Button](navbar/images/image04.png)
 
 For an item of displayType "BUTTON" the MenuItem properties are used as:
 
@@ -114,7 +138,7 @@ For an item of displayType "BUTTON" the MenuItem properties are used as:
 
 An item of type "INPUT" adds a text field to the navbar. The text field can have an optional button grouped next to it when the inputButtonText or iconName (or both) property is set. 
 
-Example:
+Example with iconName and inputButtonText:
 
 ![Input](navbar/images/image02.png)
 
@@ -134,9 +158,9 @@ For an item of displayType "INPUT" the MenuItem properties are used as:
 
 An item of type "INPUT_GROUP" behaves the same as [INPUT](#display-type-input) except that the field is rendered along with optional button as an inputgroup. There is no spacing between the field and the button.
 
-Example:
+Example with iconName and inputButtonText:
 
-![Input](navbar/images/image03.png)
+![Inputgroup](navbar/images/image03.png)
 
 ## SubMenuItem type
 
