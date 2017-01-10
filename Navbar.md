@@ -176,4 +176,72 @@ SubMenuItem is a custom type of the Navbar component describing an entry of a su
 
 # Navbar events
 
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onMenuItemClicked | event:JSEvent, menuItem:[MenuItem](#menuitem) | | Method that will be called if the item is clicked on (MENU_ITEM, BUTTON), a submenu is selected (MENU_ITEM with subMenuItems) or the user hits enter, leaves the field or clicks the optional button (INPUT, INPUT_GROUP). This method is only called when the menu item itself has no onAction method assigned.
+
 # Navbar API
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| [setMenuItems](#setMenuItems) | menuItems:[menuItem](#menuitem)[] | | Sets all menu items of the nav bar. |
+| [addMenuItem](#addMenuItem) | menuItem:[menuItem](#menuitem) | | Adds the given menu item to the bar. |
+| [removeMenuItem](#removeMenuItem) | itemId:String | | Removes the item with the given ID from the bar. |
+| [setMenuSelected](#setMenuSelected) | itemId:String | | Sets the item with the given ID as selected (marks it "active"). Only visible for items of type MENU_ITEM. |
+| [getSelectedMenu](#getSelectedMenu) | | | Returns the currently selected menu. |
+
+## setMenuItems
+
+Sets all menu items of the navbar. The branding remains untouched.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [menuItem](#menuitem)[] | menuItems| The menu items to set. | Required |
+
+**Returns** void
+
+## addMenuItem
+
+Adds the given item to the navbar.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [menuItem](#menuitem) | itemToAdd | The item to add | Required |
+
+**Returns** void
+
+## removeMenuItem
+
+Removes the item with the given itemId from the bar.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| String | itemId| The identifier of the item to remove | Required |
+
+**Returns** void
+
+## setMenuSelected
+
+Sets the item with the given ID as selected (sets the isActive property). Items of type MENU_ITEM will be rendered with a different background color when selected.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| String | itemId| The identifier of the item to remove | Required |
+
+**Returns** void
+
+## getSelectedMenu
+
+Returns the currently selected menu item.
+
+**Params** none
+
+**Returns** void
