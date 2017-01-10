@@ -29,3 +29,8 @@ Add-on buttons are a component specific javascript type with the following prope
 | imageStyleClass | String | null | An optional style class to render an image before the button's text. Any glyhicon or font awesome icon can be used (e.g. "glyphicon glyphicon-search" or "fa fa-car") |
 | name | String | null | The name of the button (that name is passed as second argument to any event handler fired from the button) |
 | onAction | Function | null | onAction method of the button. The method fired receives a JSEvent, the button name, the button text and the button index as arguments. |
+| onDoubleClick | Function | null | onDoubleClick method of the button. The method fired receives a JSEvent, the button name, the button text and the button index as arguments. |
+| onRightClick | Function | null | onRightClick method of the button. The method fired receives a JSEvent, the button name, the button text and the button index as arguments. |
+| position | String | "RIGHT" | Controls whether the button is shown left ("LEFT") or right ("RIGHT") of the text field. Default is "RIGHT" |
+| styleClass | String | "btn-default" | Optional styleClass for the button. Typically one of bootstraps button classes ("btn-default", "btn-primary", "btn-success", "btn-info", "btn-warning", "btn-danger", "btn-link"). Default is "btn-default" |
+| text | String | null | The text of the button |
