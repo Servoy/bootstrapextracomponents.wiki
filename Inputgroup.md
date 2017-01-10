@@ -2,6 +2,11 @@ Inputgroups are input fields with text- or button add-ons grouped into one eleme
 
 ![Inputgroup](inputgroup/images/image01.png)
 
+Table of contents
+- [Inputgroup properties](#inputgroup-properties)
+- [Inputgroup events](#inputgroup-events)
+- [Inputgroup API](#inputgroup-api)
+
 # Inputgroup properties
 
 The component has the following properties:
@@ -61,3 +66,10 @@ AddOn is a component specific javascript type with the following properties:
 | onFocusGained | event:JSEvent| | The method that is executed when the component gains focus. |
 | onFocusLost | event:JSEvent | | The method that is executed when the component looses focus. |
 | onRightClick | event:JSEvent | | The method that is executed when a right click occurs in the text field. |
+
+# Inputgroup API
+
+# Sidenav API
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| [addAddOn](#addAddOn) | addOn:[AddOn](#menu-item), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
