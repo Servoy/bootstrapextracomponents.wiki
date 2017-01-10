@@ -51,3 +51,13 @@ AddOn is a component specific javascript type with the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | position | String | "RIGHT" | Controls whether the button is shown left ("LEFT") or right ("RIGHT") of the text field. Default is "RIGHT" |
 | text | String | null | The text to show |
+
+# Inputgroup events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onAction| event:JSEvent | | Method that is executed when the enter key is hit. |
+| onDataChange | oldValue:String, newValue:String, event:JSEvent | Boolean | Method that is executed when the data in the component is successfully changed. |
+| onFocusGained | event:JSEvent| | The method that is executed when the component gains focus. |
+| onFocusLost | event:JSEvent | | The method that is executed when the component looses focus. |
+| onRightClick | event:JSEvent | | The method that is executed when a right click occurs in the text field. |
