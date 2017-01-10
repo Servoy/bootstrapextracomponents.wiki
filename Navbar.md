@@ -31,6 +31,21 @@ Table of contents
 
 # Navbar properties
 
+The component has the following core properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| brandLogo | Media | | An optional media shown as branding logo in the upper left corner. |
+| brandLogoStyleClass | String | null | Optional style class(es) that can be added to the brandLogo media.  |
+| brandText | String | | An optional branding text shown in the upper left corner (after the optional brandLogo) |
+| fixed | String | | Controls whether the toolbar is fixed to either top or bottom of the screen |
+| inverse | Boolean | false | When `true`, the navbar will be shown inverted (usually white text on black bar) |
+| markClickedItemActive | Boolean | false | When `true`, items of displayType MENU_ITEM will be shown as "active" when clicked |
+| menuItems | [menuItem[]](#menuitem-type) | null | The array holding all menu items currently shown |
+| readOnly | dataprovider | false | The readonly state of the component, default false. |
+| styleClass | String | null | Additional style class(es) of the component |
+| visible | Boolean | true | The visible property of the component, default true. |
+
 ## MenuItem type
 
 ### Display type MenuItem
@@ -42,6 +57,8 @@ Table of contents
 ### Display type Input
 
 ### Display type Inputgroup
+
+## SubMenuItem type
 
 # Navbar events
 
