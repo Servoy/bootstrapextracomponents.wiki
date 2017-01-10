@@ -148,3 +148,14 @@ Sets all add-on texts of the component.
 **Returns** void
 
 Sets all add-on buttons of the component.
+
+## requestFocus
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+
+**Returns** void
+
+Requests the focus of the component.
