@@ -41,7 +41,7 @@ Here is an example with two buttons:
 
 In developer these buttons are defined as shown in the following screenshot:
 
-![Developer](inputgroup/images/image03.png)
+<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/Inputgroup/inputgroup/images/image03.png" width="200">
 
 ## AddOn type
 
