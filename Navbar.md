@@ -48,6 +48,24 @@ The component has the following core properties:
 
 ## MenuItem type
 
+MenuItem is a custom type of the Navbar component describing an entry in the navbar with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| dataProvider | Dataprovider | | Dataprovider for a text field (only used for display types "INPUT" and "INPUT_GROUP") |
+| displayType | String | MENU_ITEM | Controls the appearance of the menu item. One of "MENU_ITEM", "TEXT", "BUTTON", "INPUT" or "INPUT_GROUP". Default is "MENU_ITEM". |
+| iconName | String | | An optional icon added to the menu item. Any glyhicon or font awesome icon can be used (e.g. "glyphicon glyphicon-search" or "fa fa-car"). When used with INPUT or INPUT_GROUP used as the button's icon. |
+| inputButtonStyleClass | String | "btn-default" | Style class to control the optional button shown with INPUT or INPUT_GROUP. Typically one of bootstraps button classes ("btn-default", "btn-primary", "btn-success", "btn-info", "btn-warning", "btn-danger", "btn-link"). Default is "btn-default" |
+| inputButtonText | String | | Text of the optional button shown with INPUT or INPUT_GROUP. |
+| isActive | Boolean | false | When `true`, a MENU_ITEM item will be shown as "active" |
+| position | String | "LEFT" | Controls whether an item is shown on the left or on the right of the navbar. |
+| itemId | String | | Identifier of a menu item. This property is required to allow the component to figure out what item a user selected |
+| styleClass | String | null | Additional style class(es) of the component |
+| subMenuItems | [subMenuItem[]](#submenuitem-type) | | An optional array of sub menus for a MENU_ITEM type. When set, the item will be shown as a dropdown. |
+| text | String | | The text shown. Is used as placeholder text on INPUT or INPUT_GROUP items. |
+| tooltip | String | | An optional tooltip for the item. |
+| valuelist | Valuelist | | When set, an INPUT or INPUT_GROUP item will show a typeahead list. |
+
 ### Display type MenuItem
 
 ### Display type Text
