@@ -1,2 +1,53 @@
-Inputgroups are input fields with text- or button add-ons grouped into one element
+Inputgroups are input fields with text- or button add-ons grouped into one element such as this one:
 
+![Inputgroup](inputgroup/images/image01.png)
+
+# Inputgroup properties
+
+The component has the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| addOnButtons | AddOnButton[] | null | An array of buttons added either left or right of the field |
+| addOns | AddOn[] | null | An array of text add-ons added either left or right of the field |
+| dataProvider | dataprovider | null | The dataprovider for the text field |
+| enabled | Boolean | true | The enable state of the component, default true.  |
+| format | String| null | The field's format |
+| inputType | String | text | The input type of the field ("text", "password" or "number") |
+| playeholderText | String | null | The placeholder text of the text field |
+| readOnly | dataprovider | false | The readonly state of the component, default false. |
+| styleClass | String | null | Additional style class(es) of the component |
+| tabSeq | Number | null | The element's tab sequence |
+| visible | Boolean | true | The visible property of the component, default true. |
+
+## AddOnButton type
+
+AddOnButton is a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| imageStyleClass | String | null | An optional style class to render an image before the button's text. Any glyhicon or font awesome icon can be used (e.g. "glyphicon glyphicon-search" or "fa fa-car") |
+| name | String | null | The name of the button (that name is passed as second argument to any event handler fired from the button) |
+| onAction | Function | event:JSEvent, btnName:String, btnText:String, btnIndex:Number | onAction method of the button. The method fired receives a JSEvent, the button name, the button text and the button index as arguments. |
+| onDoubleClick | Function | event:JSEvent, btnName:String, btnText:String, btnIndex:Number | onDoubleClick method of the button. The method fired receives a JSEvent, the button name, the button text and the button index as arguments. |
+| onRightClick | Function | event:JSEvent, btnName:String, btnText:String, btnIndex:Number | onRightClick method of the button. The method fired receives a JSEvent, the button name, the button text and the button index as arguments. |
+| position | String | "RIGHT" | Controls whether the button is shown left ("LEFT") or right ("RIGHT") of the text field. Default is "RIGHT" |
+| styleClass | String | "btn-default" | Optional styleClass for the button. Typically one of bootstraps button classes ("btn-default", "btn-primary", "btn-success", "btn-info", "btn-warning", "btn-danger", "btn-link"). Default is "btn-default" |
+| text | String | null | The text of the button |
+
+Here is an example with two buttons:
+
+![Buttons](inputgroup/images/image02.png)
+
+In developer these buttons are defined as shown in the following screenshot:
+
+![Developer](inputgroup/images/image03.png)
+
+## AddOn type
+
+AddOn is a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| position | String | "RIGHT" | Controls whether the button is shown left ("LEFT") or right ("RIGHT") of the text field. Default is "RIGHT" |
+| text | String | null | The text to show |
