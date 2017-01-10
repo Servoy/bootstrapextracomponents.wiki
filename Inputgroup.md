@@ -72,4 +72,4 @@ AddOn is a component specific javascript type with the following properties:
 # Sidenav API
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [addAddOn](#addAddOn) | addOn:[AddOn](#menu-item), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
+| [addAddOn](#addAddOn) | addOn:[AddOn](#addon-type), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
