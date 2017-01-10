@@ -22,7 +22,7 @@ The component has the following properties:
 
 ## AddOnButton type
 
-Add-on buttons are a component specific javascript type with the following properties:
+AddOnButton is a component specific javascript type with the following properties:
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
@@ -34,3 +34,12 @@ Add-on buttons are a component specific javascript type with the following prope
 | position | String | "RIGHT" | Controls whether the button is shown left ("LEFT") or right ("RIGHT") of the text field. Default is "RIGHT" |
 | styleClass | String | "btn-default" | Optional styleClass for the button. Typically one of bootstraps button classes ("btn-default", "btn-primary", "btn-success", "btn-info", "btn-warning", "btn-danger", "btn-link"). Default is "btn-default" |
 | text | String | null | The text of the button |
+
+## AddOn type
+
+AddOn is a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| position | String | "RIGHT" | Controls whether the button is shown left ("LEFT") or right ("RIGHT") of the text field. Default is "RIGHT" |
+| text | String | null | The text to show |
