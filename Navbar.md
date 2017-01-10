@@ -184,11 +184,11 @@ SubMenuItem is a custom type of the Navbar component describing an entry of a su
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [setMenuItems](#setMenuItems) | menuItems:[menuItem](#menuitem)[] | | Sets all menu items of the nav bar. |
-| [addMenuItem](#addMenuItem) | menuItem:[menuItem](#menuitem) | | Adds the given menu item to the bar. |
-| [removeMenuItem](#removeMenuItem) | itemId:String | | Removes the item with the given ID from the bar. |
-| [setMenuSelected](#setMenuSelected) | itemId:String | | Sets the item with the given ID as selected (marks it "active"). Only visible for items of type MENU_ITEM. |
-| [getSelectedMenu](#getSelectedMenu) | | | Returns the currently selected menu. |
+| [setMenuItems](#setmenuitems) | menuItems:[menuItem](#menuitem-type)[] | | Sets all menu items of the nav bar. |
+| [addMenuItem](#addmenuitem) | menuItem:[menuItem](#menuitem-type) | | Adds the given menu item to the bar. |
+| [removeMenuItem](#removemenuitem) | itemId:String | | Removes the item with the given ID from the bar. |
+| [setMenuSelected](#setmenuselected) | itemId:String | | Sets the item with the given ID as selected (marks it "active"). Only visible for items of type MENU_ITEM. |
+| [getSelectedMenu](#getselectedmenu) | | | Returns the currently selected menu. |
 
 ## setMenuItems
 
@@ -198,7 +198,7 @@ Sets all menu items of the navbar. The branding remains untouched.
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
-| [menuItem](#menuitem)[] | menuItems| The menu items to set. | Required |
+| [menuItem](#menuitem-type)[] | menuItems| The menu items to set. | Required |
 
 **Returns** void
 
@@ -210,7 +210,7 @@ Adds the given item to the navbar.
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
-| [menuItem](#menuitem) | itemToAdd | The item to add | Required |
+| [menuItem](#menuitem-type) | itemToAdd | The item to add | Required |
 
 **Returns** void
 
