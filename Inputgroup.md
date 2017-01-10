@@ -4,6 +4,8 @@ Inputgroups are input fields with text- or button add-ons grouped into one eleme
 
 # Inputgroup properties
 
+The component has the following properties:
+
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | addOnButtons | AddOnButton[] | null | An array of buttons added either left or right of the field |
@@ -17,3 +19,7 @@ Inputgroups are input fields with text- or button add-ons grouped into one eleme
 | styleClass | String | null | Additional style class(es) of the component |
 | tabSeq | Number | null | The element's tab sequence |
 | visible | Boolean | true | The visible property of the component, default true. |
+
+# AddOnButton type
+
+Add-on buttons 
