@@ -20,6 +20,6 @@ The component has the following properties:
 | tabSeq | Number | null | The element's tab sequence |
 | visible | Boolean | true | The visible property of the component, default true. |
 
-# AddOnButton type
+## AddOnButton type
 
 Add-on buttons 
