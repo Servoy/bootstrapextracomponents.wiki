@@ -41,7 +41,7 @@ Here is an example with two buttons:
 
 In developer these buttons are defined as shown in the following screenshot:
 
-<img src="inputgroup/images/image03.png" width="500">
+<img src="inputgroup/images/image03.png" width="400">
 
 ## AddOn type
 
