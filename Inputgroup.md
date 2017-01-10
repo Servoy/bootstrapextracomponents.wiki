@@ -72,4 +72,10 @@ AddOn is a component specific javascript type with the following properties:
 # Sidenav API
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [addAddOn](#addAddOn) | addOn:[AddOn](#addon-type), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
+| [addAddOn](#addAddOn) | addOn:[AddOn](#addon-type) | | Adds an add-on text to the component. |
+| [addAddOnButton](#addAddOnButton) | addOnButton:[addOnButton](#addonbutton-type) | | Adds an add-on button to the component. |
+| [clearAddOnButtons](#clearAddOnButtons) | | | Removes all buttons from the component. |
+| [clearAddOns](#clearAddOns) | | | Removes all add-on texts from the component. |
+| [setAddOns](#setAddOns) | addOns:[AddOn[]](#addon-type) | | Sets all add-on texts of the component. |
+| [setAddOnButtons](#setAddOnButtons) | addOnButtons:[addOnButton[]](#addonbutton-type) | | Sets all add-on buttons of the component. |
+| [requestFocus](#requestFocus) | | | Requests the focus of the text field. |
