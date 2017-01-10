@@ -35,6 +35,14 @@ AddOnButton is a component specific javascript type with the following propertie
 | styleClass | String | "btn-default" | Optional styleClass for the button. Typically one of bootstraps button classes ("btn-default", "btn-primary", "btn-success", "btn-info", "btn-warning", "btn-danger", "btn-link"). Default is "btn-default" |
 | text | String | null | The text of the button |
 
+Here is an example with two buttons:
+
+![Buttons](inputgroup/images/image02.png)
+
+In developer these buttons are defined as shown in the following screenshot:
+
+![Developer](inputgroup/images/image03.png)
+
 ## AddOn type
 
 AddOn is a component specific javascript type with the following properties:
