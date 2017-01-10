@@ -65,6 +65,7 @@ MenuItem is a custom type of the Navbar component describing an entry in the nav
 | text | String | | The text shown. Is used as placeholder text on INPUT or INPUT_GROUP items. |
 | tooltip | String | | An optional tooltip for the item. |
 | valuelist | Valuelist | | When set, an INPUT or INPUT_GROUP item will show a typeahead list. |
+| onAction | Function | | Function that will be called if the item is clicked on (MENU_ITEM, BUTTON), a submenu is selected (MENU_ITEM with subMenuItems) or the user hits enter, leaves the field or clicks the optional button (INPUT, INPUT_GROUP). If not set, the component will call the onMenuItemClicked method assigned to the component itself. |
 
 ### Display type MenuItem
 
@@ -78,14 +79,58 @@ For an item of displayType "MENU_ITEM" the MenuItem properties are used as:
 | inputButtonText | not used |
 | subMenuItems | When set, the item will be shown as a dropdown menu |
 | valuelist | not used |
+| onAction | Fired when the user clicks on the item or selects an item from the dropdown menu | 
 
 ### Display type Text
 
+For an item of displayType "TEXT" the MenuItem properties are used as:
+
+| Property   | Usage
+| :--------- | :-------------------------------------------------------------------|
+| dataProvider | not used  |
+| iconName | icon to the left of the entry's name |
+| inputButtonStyleClass | not used |
+| inputButtonText | not used |
+| subMenuItems | not used |
+| valuelist | not used |
+| onAction | not fired | 
+
 ### Display type Button
+
+For an item of displayType "BUTTON" the MenuItem properties are used as:
+
+| Property   | Usage
+| :--------- | :-------------------------------------------------------------------|
+| dataProvider | not used  |
+| iconName | icon to the left of the entry's name |
+| inputButtonStyleClass | not used |
+| inputButtonText | not used |
+| subMenuItems | not used |
+| valuelist | not used |
+| onAction | fired when the user clicks on an item | 
+| styleClass | Button style class. Typically one of bootstraps button classes ("btn-default", "btn-primary", "btn-success", "btn-info", "btn-warning", "btn-danger", "btn-link"). Default is "btn-default". |
 
 ### Display type Input
 
+An item of type "INPUT" adds a text field to the navbar. The text field can have an optional button grouped next to it when the inputButtonText or iconName (or both) property is set. 
+
+For an item of displayType "INPUT" the MenuItem properties are used as:
+
+| Property   | Usage
+| :--------- | :-------------------------------------------------------------------|
+| dataProvider | used to assign the dataprovider of the field  |
+| iconName | When set a button with that icon is shown next to the input field. Any glyhicon or font awesome icon can be used (e.g. "glyphicon glyphicon-search" or "fa fa-car"). |
+| inputButtonStyleClass | Used for the optional button. Typically one of bootstraps button classes ("btn-default", "btn-primary", "btn-success", "btn-info", "btn-warning", "btn-danger", "btn-link"). Default is "btn-default". |
+| inputButtonText | When set a button with the text is shown next to the input field. |
+| subMenuItems | not used |
+| valuelist | When set, the input will show a typeahead list. |
+| onAction | fired when the user hits enter in the field, leaves the field or clicks on the optional button next to the field. | 
+
 ### Display type Inputgroup
+
+An item of type "INPUT_GROUP" behaves the same as [INPUT](#display-type-input) except that the field is rendered along with optional button as an inputgroup. There is no spacing between the field and the button.
+
+
 
 ## SubMenuItem type
 
