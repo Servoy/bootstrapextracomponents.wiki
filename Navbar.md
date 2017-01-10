@@ -68,6 +68,17 @@ MenuItem is a custom type of the Navbar component describing an entry in the nav
 
 ### Display type MenuItem
 
+For an item of displayType "MENU_ITEM" the MenuItem properties are used as:
+
+| Property   | Usage
+| :--------- | :-------------------------------------------------------------------|
+| dataProvider | not used  |
+| iconName | icon to the left of the entry's name |
+| inputButtonStyleClass | not used |
+| inputButtonText | not used |
+| subMenuItems | When set, the item will be shown as a dropdown menu |
+| valuelist | not used |
+
 ### Display type Text
 
 ### Display type Button
