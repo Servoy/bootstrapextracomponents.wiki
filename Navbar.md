@@ -97,7 +97,7 @@ For an item of displayType "MENU_ITEM" the MenuItem properties are used as:
 
 ### Display type Text
 
-Plain text show in the bar:
+Plain text shown in the bar:
 
 ![Text](navbar/images/image05.png)
 
@@ -117,7 +117,7 @@ For an item of displayType "TEXT" the MenuItem properties are used as:
 
 A normal button.
 
-Example with text "Button", iconName "glyphicon glyphicon-camera" and styleClass "btn-primary":
+Example with text "Button 1", iconName "glyphicon glyphicon-camera" and styleClass "btn-primary":
 
 ![Button](navbar/images/image04.png)
 
@@ -163,6 +163,16 @@ Example with iconName and inputButtonText:
 ![Inputgroup](navbar/images/image03.png)
 
 ## SubMenuItem type
+
+SubMenuItem is a custom type of the Navbar component describing an entry of a submenu of a MenuItem of displayType MENU_ITEM. It has the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| iconName | String | | An optional icon added to the menu item. Any glyhicon or font awesome icon can be used (e.g. "glyphicon glyphicon-search" or "fa fa-car"). When used with INPUT or INPUT_GROUP used as the button's icon. |
+| itemId | String | | Identifier of the menu item. This property is required to allow the component to figure out what item a user selected |
+| text | String | | The text shown. |
+| onAction | Function | | Function that will be called if the item is selected. If not set, the component will call the onMenuItemClicked method assigned to the component itself. |
+| isDivider | Boolean | false | When true the entry is shown as a menu separator (then all other properties are ignored). |
 
 # Navbar events
 
