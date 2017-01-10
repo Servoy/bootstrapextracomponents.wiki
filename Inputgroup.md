@@ -131,7 +131,7 @@ Removes all add-on texts from the component.
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
-| [AddOn[]](#addon-type) | addOns | The [AddOns](#addon-type) to add | Required |
+| [AddOn[]](#addon-type) | addOns | The add-on texts to set | Required |
 
 **Returns** void
 
@@ -143,7 +143,7 @@ Sets all add-on texts of the component.
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
-| [AddOnButton[]](#addonbutton-type) | addOnButtons | The [AddOnButton](#addonbutton-type) to add | Required |
+| [AddOnButton[]](#addonbutton-type) | addOnButtons | The add-on buttons to set | Required |
 
 **Returns** void
 
