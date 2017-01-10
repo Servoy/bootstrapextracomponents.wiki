@@ -105,10 +105,7 @@ Adds the given [AddOnButton](#addonbutton-type) to the component.
 
 ## clearAddOnButtons
 
-**Params**
-
-| Type   | Name  | Description           | Required |
-| :----- |:------| :--------------------| :---------- |
+**Params** none
 
 **Returns** void
 
@@ -116,10 +113,7 @@ Removes all add-on buttons from the component.
 
 ## clearAddOns
 
-**Params**
-
-| Type   | Name  | Description           | Required |
-| :----- |:------| :--------------------| :---------- |
+**Params** none
 
 **Returns** void
 
@@ -151,10 +145,7 @@ Sets all add-on buttons of the component.
 
 ## requestFocus
 
-**Params**
-
-| Type   | Name  | Description           | Required |
-| :----- |:------| :--------------------| :---------- |
+**Params** none 
 
 **Returns** void
 
