@@ -79,3 +79,15 @@ AddOn is a component specific javascript type with the following properties:
 | [setAddOns](#setAddOns) | addOns:[AddOn[]](#addon-type) | | Sets all add-on texts of the component. |
 | [setAddOnButtons](#setAddOnButtons) | addOnButtons:[addOnButton[]](#addonbutton-type) | | Sets all add-on buttons of the component. |
 | [requestFocus](#requestFocus) | | | Requests the focus of the text field. |
+
+## addAddOn
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| AddOn(#addon-type) | addOnToAdd | The AddOn to add | Required |
+
+**Returns** 
+
+Adds the given AddOn(#addon-type) to the component.
