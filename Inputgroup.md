@@ -3,7 +3,7 @@ Inputgroups are input fields with text- or button add-ons grouped into one eleme
 ![Inputgroup](inputgroup/images/image01.png)
 
 Table of contents
-*- [Inputgroup properties](#inputgroup-properties)
+* [Inputgroup properties](#inputgroup-properties)
 ** [AddOn type](#addon-type)
 * [Inputgroup events](#inputgroup-events)
 * [Inputgroup API](#inputgroup-api)
