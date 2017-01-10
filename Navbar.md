@@ -4,8 +4,8 @@ The Navbar component wraps a bootstrap navbar (see [here](http://getbootstrap.co
 
 A Navbar is a simple navigation bar that offers
 
-* a branding logo on the left (optional)
-* a branding text on the left (optional)
+* an optional branding logo on the left (the Servoy logo in the example above)
+* an optional branding text on the left ("Servoy Navbar" in the example above)
 * two bars with any number of 
  * plain texts
  * single clickable menu entries
