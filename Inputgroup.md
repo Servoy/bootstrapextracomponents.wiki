@@ -22,4 +22,10 @@ The component has the following properties:
 
 ## AddOnButton type
 
-Add-on buttons 
+Add-on buttons are a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| imageStyleClass | String | null | An optional style class to render an image before the button's text. Any glyhicon or font awesome icon can be used (e.g. "glyphicon glyphicon-search" or "fa fa-car") |
+| name | String | null | The name of the button (that name is passed as second argument to any event handler fired from the button) |
+| onAction | Function | null | onAction method of the button. The method fired receives a JSEvent, the button name, the button text and the button index as arguments. |
