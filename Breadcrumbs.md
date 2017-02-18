@@ -20,3 +20,12 @@ The component has the following properties:
 | crumbStyleClass | String | null | The style class used for crumbs  |
 | lastCrumbStyleClass | String | null | The style class used for the last crumb |
 | visible | Boolean | true | The visible property of the component, default true. |
+
+## Crumb type
+
+Crumb is a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| crumbId | String | null | An Id used to identify the crumb |
+| displayName | String | null | The name of the crumb as shown in the component |
