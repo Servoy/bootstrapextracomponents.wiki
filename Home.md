@@ -30,5 +30,14 @@ Extend form controls by adding text or buttons before, after, or on both sides o
 
 ![Input group](https://github.com/Servoy/bootstrapextracomponents/wiki/inputgroup/images/image01.png)
 
-* [Navbar](https://github.com/Servoy/bootstrapextracomponents/wiki/Navbar)
-* [Rating](https://github.com/Servoy/bootstrapextracomponents/wiki/Rating)
+## [Navbar](https://github.com/Servoy/bootstrapextracomponents/wiki/Navbar)
+
+Navbars are responsive meta components that serve as navigation headers for your application or site.
+
+![Navbar](https://github.com/Servoy/bootstrapextracomponents/wiki/navbar/images/image01.png)
+
+## [Rating](https://github.com/Servoy/bootstrapextracomponents/wiki/Rating)
+
+Simple rating component that can render any font-awesome icon as rating symbol
+
+![Rating](https://github.com/Servoy/bootstrapextracomponents/wiki/rating/images/image_01.png)
