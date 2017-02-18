@@ -42,4 +42,12 @@ cssProperty is a component specific javascript type with the following propertie
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | propertyName| String | null | The name of the css property to set (e.g. 'width') |
-| propertyValue| String | null | The value of the property (e.g. '100%' |
+| propertyValue| String | null | The value of the property (e.g. '100%') |
+
+# Carousel events
+
+The carousel currently has no events
+
+# Carousel API
+
+The carousel currently has no API
