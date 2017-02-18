@@ -4,7 +4,7 @@ Bootstrap extra components are a set of components for NG client based on basic 
 
 Based on [bootstrap badges](http://getbootstrap.com/components/#badges) to easily highlight new or unread items
 
-![Badges](badges/images/image_01.png)
+![Badges](https://github.com/Servoy/bootstrapextracomponents/wiki/badges/images/image_01.png)
 
 * [Breadcrumbs](https://github.com/Servoy/bootstrapextracomponents/wiki/Breadcrumbs)
 * [Button group](https://github.com/Servoy/bootstrapextracomponents/wiki/Button-group)
