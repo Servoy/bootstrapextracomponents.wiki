@@ -35,3 +35,56 @@ Crumb is a component specific javascript type with the following properties:
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | onCrumbClicked | event:JSEvent, crumb:[crumb](#crumb-type), index:Number | | Fired when a crumb is clicked |
+
+# Breadcrumbs API
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| [addCrumb](#addCrumb) | crumb:[crumb](#crumb-type) | | Adds the given crumb to the end of the list of crumbs. |
+| [removeLastCrumb](#removeLastCrumb) | | | Removes the last crumb from the component. |
+| [setCrumbs](#setCrumbs) | crumbs:[crumb[]](#crumb-type) | | Sets all crumbs of the component. |
+| [removeCrumbsAfter](#removeCrumbsAfter) | index:Number | | Removes all crumbs after the given index. |
+
+## addCrumb
+
+Adds a [crumb](#crumb-type) at the end
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [crumb](#crumb-type) | crumb | The [crumb](#crumb-type) to add | Required |
+
+**Returns** void
+
+## removeLastCrumb
+
+Removes the last crumb
+
+**Params** none
+
+**Returns** void
+
+## setCrumbs
+
+Sets all crumbs
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [crumb[]](#crumb-type) | crumbs | The [crumbs](#crumb-type) to set | Required |
+
+**Returns** void
+
+## removeCrumbsAfter
+
+Removes all crumbs after the given index
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | index | The index after which all crumbs are removed | Required |
+
+**Returns** void
