@@ -13,6 +13,11 @@ Used to indicate the current page's location within a navigational hierarchy
 ![Breadcrumbs](https://github.com/Servoy/bootstrapextracomponents/wiki/breadcrumbs/images/image_01.png)
 
 * [Button group](https://github.com/Servoy/bootstrapextracomponents/wiki/Button-group)
+
+Group a series of buttons together on a single line
+
+![Button group](https://github.com/Servoy/bootstrapextracomponents/wiki/buttongroup/images/image_01.png)
+
 * [Carousel](https://github.com/Servoy/bootstrapextracomponents/wiki/Carousel)
 * [Input group](https://github.com/Servoy/bootstrapextracomponents/wiki/Inputgroup)
 * [Navbar](https://github.com/Servoy/bootstrapextracomponents/wiki/Navbar)
