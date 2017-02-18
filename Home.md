@@ -18,12 +18,17 @@ Group a series of buttons together on a single line
 
 ![Button group](https://github.com/Servoy/bootstrapextracomponents/wiki/buttongroup/images/image_01.png)
 
-* [Carousel](https://github.com/Servoy/bootstrapextracomponents/wiki/Carousel)
+## [Carousel](https://github.com/Servoy/bootstrapextracomponents/wiki/Carousel)
 
 Image carousel for either images of a foundset or images that were set at design or runtime.
 
 ![Carousel](https://github.com/Servoy/bootstrapextracomponents/wiki/carousel/images/image_01.png)
 
-* [Input group](https://github.com/Servoy/bootstrapextracomponents/wiki/Inputgroup)
+## [Input group](https://github.com/Servoy/bootstrapextracomponents/wiki/Inputgroup)
+
+Extend form controls by adding text or buttons before, after, or on both sides of an input field.
+
+![Input group](https://github.com/Servoy/bootstrapextracomponents/wiki/inputgroup/images/image01.png)
+
 * [Navbar](https://github.com/Servoy/bootstrapextracomponents/wiki/Navbar)
 * [Rating](https://github.com/Servoy/bootstrapextracomponents/wiki/Rating)
