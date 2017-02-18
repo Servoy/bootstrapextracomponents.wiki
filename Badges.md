@@ -21,7 +21,7 @@ The component has the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | enabled | Boolean | true | Whether the component is enabled or not |
 | displayType | String | BUTTON | Controls the display type of the component: either "BUTTON" or "LABEL" |
-| styleClass | String | null | Additional style class(es) of the component |
+| styleClass | String | null | Additional style class(es) of the component. When the displayType is BUTTON, any of the bootstrap button classes (e.g. 'btn-primary') can be used. |
 | text | String | Badge | The text shown on the label or button |
 | badgeText | String | 0 | The badge text shown on the label or button |
 | visible | Boolean | true | The visible property of the component, default true. |
