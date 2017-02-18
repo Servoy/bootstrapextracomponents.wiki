@@ -7,3 +7,21 @@ Star example:
 Hearts example:
 
 ![Rating hearts](rating/images/image_02.png)
+
+Table of contents
+* [Rating properties](#rating-properties)
+* [Rating events](#rating-events)
+* [Rating API](#rating-api)
+
+# Rating properties
+
+The component has the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| dataProvider | Dataprovider | null | The dataprovider that provides the value |
+| enabled | Boolean | true | Whether the component is enabled or not |
+| max | Number | 5 | The maxmium value that can be selected (minimum is always 1) |
+| stateOn | String | glyphicon-star | class name of the image shown when the value is less or equal to this item's value (<i> tag); can be any glyphicon or font-awesome icon; defaults to 'glyphicon-star' |
+| stateOff | String | glyphicon-star | class name of the image shown when the value is greater than this item's value (<i> tag); can be any glyphicon or font-awesome icon; defaults to 'glyphicon-star' |
+| visible | Boolean | true | Whether the component is visible or not |
