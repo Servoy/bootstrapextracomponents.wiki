@@ -16,7 +16,7 @@ The component has the following properties:
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | cycleInterval | Number | 5000 | Number of milliseconds between transitions; when <= 0, slides will not auto-cylce |
-| imageCss | cssProperty[] | null | css properties for the images; if set, the imageOptions property is ignored |
+| imageCss | [cssProperty[]](#cssproperty-type) | null | css properties for the images; if set, the imageOptions property is ignored |
 | imageOptions | String | Reduce | Attempts to size images of different sizes to either "Reduce" (images are only reduced when larger), "Reduce/Enlarge" (images are resized to fit the component), "Scale to fit" (images are proportionally resized to fit the component) and "Crop" (images are cut off when larger) |
 | lazyLoading | Boolean | true | When true, images are only loaded when needed |
 | noPause | Boolean | false | When true, the animation does not stop when the mouse is over the component |
@@ -25,3 +25,21 @@ The component has the following properties:
 | slidesFoundset | JSFoundSet | null | Foundset to load images from; the "image" dataprovider provides the image, the "caption" dataprovider provides the caption text shown |
 | styleClass | Boolean | true | Additional style classe(s) of the component |
 | visible | Boolean | true | The visible property of the component, default true. |
+
+## Slide type
+
+Slide is a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| imageUrl | String | null | The url to load the image from |
+| caption| String | null | The caption text of the image |
+
+## cssProperty type
+
+cssProperty is a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| propertyName| String | null | The name of the css property to set (e.g. 'width') |
+| propertyValue| String | null | The value of the property (e.g. '100%' |
