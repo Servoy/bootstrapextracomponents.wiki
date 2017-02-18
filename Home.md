@@ -1,18 +1,18 @@
 Bootstrap extra components are a set of components for NG client based on basic bootstrap UI elements. Currently, the following components are available:
 
-# [Badges](https://github.com/Servoy/bootstrapextracomponents/wiki/Badges)
+## [Badges](https://github.com/Servoy/bootstrapextracomponents/wiki/Badges)
 
 Based on [bootstrap badges](http://getbootstrap.com/components/#badges) to easily highlight new or unread items
 
 ![Badges](https://github.com/Servoy/bootstrapextracomponents/wiki/badges/images/image_02.png)
 
-# [Breadcrumbs](https://github.com/Servoy/bootstrapextracomponents/wiki/Breadcrumbs)
+## [Breadcrumbs](https://github.com/Servoy/bootstrapextracomponents/wiki/Breadcrumbs)
 
 Used to indicate the current page's location within a navigational hierarchy
 
 ![Breadcrumbs](https://github.com/Servoy/bootstrapextracomponents/wiki/breadcrumbs/images/image_01.png)
 
-* [Button group](https://github.com/Servoy/bootstrapextracomponents/wiki/Button-group)
+## [Button group](https://github.com/Servoy/bootstrapextracomponents/wiki/Button-group)
 
 Group a series of buttons together on a single line
 
