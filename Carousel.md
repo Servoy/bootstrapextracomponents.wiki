@@ -1,1 +1,27 @@
-Carousel
+The Carousel component offers a simple carousel to show several images in a slide show
+
+![Carousel](https://github.com/Servoy/bootstrapextracomponents/wiki/carousel/images/image_01.png)
+
+Table of contents
+* [Carousel properties](#carousel-properties)
+ * [Slide type](#slide-type)
+ * [cssProperty type](#cssproperty-type)
+* [Carousel events](#carousel-events)
+* [Carousel API](#carousel-api)
+
+# Carousel properties
+
+The component has the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| cycleInterval | Number | 5000 | Number of milliseconds between transitions; when <= 0, slides will not auto-cylce |
+| imageCss | cssProperty[] | null | css properties for the images; if set, the imageOptions property is ignored |
+| imageOptions | String | Reduce | Attempts to size images of different sizes to either "Reduce" (images are only reduced when larger), "Reduce/Enlarge" (images are resized to fit the component), "Scale to fit" (images are proportionally resized to fit the component) and "Crop" (images are cut off when larger) |
+| lazyLoading | Boolean | true | When true, images are only loaded when needed |
+| noPause | Boolean | false | When true, the animation does not stop when the mouse is over the component |
+| noTransition | Boolean | false | Whether to disable the transition animation between slides |
+| slides | [slide[]](#slide-type) | null | Array of slides to show |
+| slidesFoundset | JSFoundSet | null | Foundset to load images from; the "image" dataprovider provides the image, the "caption" dataprovider provides the caption text shown |
+| styleClass | Boolean | true | Additional style classe(s) of the component |
+| visible | Boolean | true | The visible property of the component, default true. |
