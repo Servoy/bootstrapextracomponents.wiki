@@ -29,3 +29,9 @@ Crumb is a component specific javascript type with the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | crumbId | String | null | An Id used to identify the crumb |
 | displayName | String | null | The name of the crumb as shown in the component |
+
+# Breadcrumbs events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onCrumbClicked | event:JSEvent, crumb:[crumb](#crumb-type), index:Number | | Fired when a crumb is clicked |
