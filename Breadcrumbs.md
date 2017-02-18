@@ -15,8 +15,8 @@ The component has the following properties:
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | autoRemoveWhenClicked | Boolean | true | When true, all crumbs to the one that was clicked will be removed on click |
-| breadcrumbs | [crumb[]](#crumb-type) | null | An array of text add-ons added either left or right of the field |
-| styleClass | dataprovider | null | The dataprovider for the text field |
-| crumbStyleClass | Boolean | true | The enable state of the component, default true.  |
-| lastCrumbStyleClass | String| null | The field's format |
+| breadcrumbs | [crumb[]](#crumb-type) | null | An array of all crumbs |
+| styleClass | String | null | Additional style class(es) of the component |
+| crumbStyleClass | String | null | The style class used for crumbs  |
+| lastCrumbStyleClass | String | null | The style class used for the last crumb |
 | visible | Boolean | true | The visible property of the component, default true. |
