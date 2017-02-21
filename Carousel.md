@@ -52,11 +52,11 @@ The carousel currently has no events
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [addSlide](#addSlide) | slideToAdd:[slide](#slide-type) | | Adds the given slide at the end of the list of slides. |
-| [removeSlide](#removeSlide) | index:Number | | Removes the slide at the given index (0 based). |
-| [getSelectedIndex](#getSelectedIndex) | | Number | Gets the index of the currently selected slide (0 based). |
-| [setSelectedIndex](#setSelectedIndex) | index:Number | | Animates to the slide with the given index (0 based). |
-| [setSlides](#setSlides) | slides:[slide[]](#slide-type) | | Sets all slides to be shown. |
+| [addSlide](#addslide) | slideToAdd:[slide](#slide-type) | | Adds the given slide at the end of the list of slides. |
+| [removeSlide](#removeslide) | index:Number | | Removes the slide at the given index (0 based). |
+| [getSelectedIndex](#getselectedindex) | | Number | Gets the index of the currently selected slide (0 based). |
+| [setSelectedIndex](#setselectedindex) | index:Number | | Animates to the slide with the given index (0 based). |
+| [setSlides](#setslides) | slides:[slide[]](#slide-type) | | Sets all slides to be shown. |
 
 ## addSlide
 
