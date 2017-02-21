@@ -50,8 +50,6 @@ The carousel currently has no events
 
 # Carousel API
 
-# Breadcrumbs API
-
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [addSlide](#addSlide) | slideToAdd:[slide](#slide-type) | | Adds the given slide at the end of the list of slides. |
