@@ -50,4 +50,55 @@ The carousel currently has no events
 
 # Carousel API
 
-The carousel currently has no API
+# Breadcrumbs API
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| [addSlide](#addSlide) | slideToAdd:[slide](#slide-type) | | Adds the given slide at the end of the list of slides. |
+| [removeSlide](#removeSlide) | index:Number | | Removes the slide at the given index (0 based). |
+| [getSelectedIndex](#getSelectedIndex) | | Number | Gets the index of the currently selected slide (0 based). |
+| [setSelectedIndex](#setSelectedIndex) | index:Number | | Animates to the slide with the given index (0 based). |
+
+## addSlide
+
+Adds a [slide](#slide-type) at the end of the list of slides
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [slide](#slide-type) | slide | The [slide](#slide-type) to add | Required |
+
+**Returns** void
+
+## removeSlide
+
+Removes the slide at the given index (0 based)
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | index| The index at which to remove a slide | Required |
+
+**Returns** void
+
+## getSelectedIndex
+
+Gets the index of the currently selected slide (0 based)
+
+**Params** none
+
+**Returns** Number slideIndex
+
+## setSelectedIndex
+
+Animates to the slide with the given index (0 based).
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | index | The index of the slide to select | Required |
+
+**Returns** void
