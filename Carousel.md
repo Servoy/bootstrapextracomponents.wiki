@@ -56,6 +56,7 @@ The carousel currently has no events
 | [removeSlide](#removeSlide) | index:Number | | Removes the slide at the given index (0 based). |
 | [getSelectedIndex](#getSelectedIndex) | | Number | Gets the index of the currently selected slide (0 based). |
 | [setSelectedIndex](#setSelectedIndex) | index:Number | | Animates to the slide with the given index (0 based). |
+| [setSlides](#setSlides) | slides:[slide[]](#slide-type) | | Sets all slides to be shown. |
 
 ## addSlide
 
@@ -98,5 +99,17 @@ Animates to the slide with the given index (0 based).
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
 | Number | index | The index of the slide to select | Required |
+
+**Returns** void
+
+## setSlides
+
+Sets all slides to be shown in the carousel.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [slide[]](#slide-type) | slides | The slides to set | Required |
 
 **Returns** void
