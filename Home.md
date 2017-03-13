@@ -22,7 +22,7 @@ Group a series of buttons together on a single line
 
 Label or (split) button with a dropdown menu
 
-![Drop Down](https://github.com/Servoy/bootstrapextracomponents/wiki/dropdown/images/image_01.png)
+![Drop Down](https://github.com/Servoy/bootstrapextracomponents/wiki/dropdown/images/image_03.png)
 
 ## [Carousel](https://github.com/Servoy/bootstrapextracomponents/wiki/Carousel)
 
