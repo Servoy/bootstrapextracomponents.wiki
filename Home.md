@@ -18,6 +18,12 @@ Group a series of buttons together on a single line
 
 ![Button group](https://github.com/Servoy/bootstrapextracomponents/wiki/buttongroup/images/image_01.png)
 
+## [Drop Down](https://github.com/Servoy/bootstrapextracomponents/wiki/Drop-Down)
+
+Label or (split) button with a dropdown menu
+
+![Drop Down](https://github.com/Servoy/bootstrapextracomponents/wiki/dropdown/images/image_01.png)
+
 ## [Carousel](https://github.com/Servoy/bootstrapextracomponents/wiki/Carousel)
 
 Image carousel for either images of a foundset or images that were set at design or runtime.
@@ -35,6 +41,12 @@ Extend form controls by adding text or buttons before, after, or on both sides o
 Navbars are responsive meta components that serve as navigation headers for your application or site.
 
 ![Navbar](https://github.com/Servoy/bootstrapextracomponents/wiki/navbar/images/image01.png)
+
+## [Progress Bar](https://github.com/Servoy/bootstrapextracomponents/wiki/Progress-Bar)
+
+Simple bootstrap progress bar
+
+![Progress Bar](https://github.com/Servoy/bootstrapextracomponents/wiki/progressbar/images/image_01.png)
 
 ## [Rating](https://github.com/Servoy/bootstrapextracomponents/wiki/Rating)
 
