@@ -22,6 +22,7 @@ The component has the following properties:
 | showValue | Boolean | true | When true, the value is shown as "value / max"; only used when no valueText is set |
 | showValueAsPercentage | Boolean | true | When true, the value is shown as as percentage of max |
 | value | Number | null | The current progress; when the progress should be updated while a lengthy process is running, you need to use the API method setProgress() to see the progress updating in the client |
+| styleClass | String | null | Optional style class(es) to be set to the component. Add "progress-striped" to get a striped progress bar, "progress-striped active" to get "moving" stripes. Any other style class can be added. To specifically select the progress bar itself, use ".your-style-class > .progress-bar" as selector. To change the progress bar height, the height of the component itself and the line-height of the .progress-bar should be set |
 | visible | Boolean | true | The visible property of the component, default true. |
 
 # Progress Bar API
