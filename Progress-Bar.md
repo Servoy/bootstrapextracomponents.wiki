@@ -31,7 +31,7 @@ The component has the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [setProgress](#setprogress) | value:Number, valueText:String | | Updates the progress, optionally setting the given value text |
 
-## setprogress
+## setProgress
 
 Updates the progress, optionally setting the given value text
 
