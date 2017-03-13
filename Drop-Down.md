@@ -63,6 +63,8 @@ Adds the given menu item to the end of the list of menu items
 | :----- |:------| :--------------------| :---------- |
 | [MenuItem](#menuitem-type) | menuItem | The [menuItem](#menuitem-type) to add | Required |
 
+**Returns** void
+
 ## removeMenuItem
 
 Removes the menu item with the given ID from the component.
@@ -84,6 +86,8 @@ Sets all menu items of the component.
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
 | [MenuItem[]](#menuitem-type) | menuItems | The items of the menu to show | Required |
+
+**Returns** void
 
 # Drop Down events
 
