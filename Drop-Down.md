@@ -1,4 +1,4 @@
-The Drop Down component shows a drop down menu on either a label, a button or a split button.
+The Drop Down component shows a drop down menu (one level) on either a label, a button or a split button.
 
 Label example:
 
