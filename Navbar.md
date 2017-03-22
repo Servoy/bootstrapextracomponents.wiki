@@ -231,6 +231,18 @@ Adds the given item to the navbar.
 
 **Returns** void
 
+**Example code**
+
+<pre>
+/** @type {bootstrapextracomponents-navbar.menuItem} */
+/** @type {bootstrapextracomponents-navbar.menuItem} */
+var itemToAdd = {
+	itemId: application.getUUID().toString(), 
+	text: 'Item added'
+}
+elements.navbar.addMenuItem(itemToAdd);
+</pre>
+
 ## removeMenuItem
 
 Removes the item with the given itemId from the bar.
