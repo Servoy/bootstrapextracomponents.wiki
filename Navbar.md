@@ -204,7 +204,7 @@ Sets all menu items of the navbar. The branding remains untouched.
 
 **Example code**
 
-`var menuItems = [];
+``var menuItems = [];
 
 menuItems.push({itemId: '1', text: 'Accounts', tooltip: 'Accounts'});
 menuItems.push({itemId: '2', text: 'Invoices', tooltip: 'Invoices'});
@@ -215,7 +215,7 @@ menuItems.push({itemId: '6', text: 'Menu', position: 'RIGHT', tooltip: 'A submen
 menuItems.push({itemId: '7', text: 'Logged in as John Doe', tooltip: 'just text', displayType: 'TEXT', position: 'RIGHT'});
 
 elements.navbar.brandText = 'Accounting';
-elements.navbar.setMenuItems(menuItems);`
+elements.navbar.setMenuItems(menuItems);``
 
 ## addMenuItem
 
