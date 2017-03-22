@@ -26,8 +26,8 @@ Table of contents
     * [Display type Input](#display-type-input)
     * [Display type Inputgroup](#display-type-inputgroup)
  * [SubMenuItem type](#submenuitem-type)
-* [Navbar events](#inputgroup-events)
-* [Navbar API](#inputgroup-api)
+* [Navbar events](#navbar-events)
+* [Navbar API](#navbar-api)
 
 # Navbar properties
 
