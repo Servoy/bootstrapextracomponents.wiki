@@ -235,7 +235,6 @@ Adds the given item to the navbar.
 
 <pre>
 /** @type {bootstrapextracomponents-navbar.menuItem} */
-/** @type {bootstrapextracomponents-navbar.menuItem} */
 var itemToAdd = {
 	itemId: application.getUUID().toString(), 
 	text: 'Item added'
