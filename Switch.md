@@ -13,10 +13,11 @@ The component has the following properties:
 
 # Switch API
 
-Currently, the switches have no API.
+Currently, the switch component has no API.
 
 # Switch events
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onAction | event:JSEvent | | Fired when a badge is clicked |
+| onAction | event:JSEvent | | Fired when a switch is clicked |
+| onDataChange | event:JSEvent | | Fired when dataprovider is updated |
