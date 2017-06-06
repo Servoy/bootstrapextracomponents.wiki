@@ -54,8 +54,8 @@ Simple rating component that can render any font-awesome icon as rating symbol
 
 ![Rating](https://github.com/Servoy/bootstrapextracomponents/wiki/rating/images/image_01.png)
 
-## [Switches](https://github.com/Servoy/bootstrapextracomponents/wiki/Switches)
+## [Switch](https://github.com/Servoy/bootstrapextracomponents/wiki/Switch)
 
-Switches component (alternative to checkboxes and radio buttons)
+Switch component (alternative to checkboxes and radio buttons)
 
-![Switches](https://cloud.githubusercontent.com/assets/7150474/26816814/421ea9f0-4a59-11e7-9269-384d340c1ce5.PNG)
+![Switch](https://cloud.githubusercontent.com/assets/7150474/26816814/421ea9f0-4a59-11e7-9269-384d340c1ce5.PNG)
