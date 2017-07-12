@@ -1,4 +1,4 @@
-The switch component can be used alternatively for checkboxes and radios.
+The switch component can be used as an alternative for checkboxes and radios.
 
 Switch example:
 
