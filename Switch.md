@@ -21,10 +21,8 @@ The component has the following properties:
 | offText| String | Off | sets the negative (unchecked) text |
 | onColor| String | Primary |  sets the positive (checked) class, can be default (as default), primary, info, success, warning, or danger. |
 | onText| String | On | sets the positive (checked) text |
-| radioOff | Boolean | true | allows a radio button to be unchecked by the user (from true to false). |
 | styleClass | String | null | Additional style class(es) of the component |
 | tabSeq | Number | null | The element's tab sequence |
-| valuelist | valuelist | null | The component's valuelist (if it exists the component will shift to a group layout). |
 | visible | Boolean | true | The visible property of the component, default true. |
 # Switch API
 
