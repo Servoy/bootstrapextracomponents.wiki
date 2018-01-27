@@ -1,4 +1,15 @@
-The Collapse component is a collapsible container that can show either some custom html, a form or a number of so called "cards". In its most simple form it will look like this
+The Collapse component is a collapsible container that can show either some custom html, a form or a number of so called "cards". 
+
+Table of contents
+1. [Collapse properties](#collapse-properties)
+2. [Custom types](#custom-types)
+- [Collapsible type](#collapsible-type)
+- [Card type](#card-type)
+3. [Collapsible events](#collapsible-events)
+4. [Collapsible API](#collapsible-api)
+5. [Custom styling](#custom-styling)
+
+In its most simple form it will look like this
 
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_basic.PNG" width="200">
 
@@ -15,16 +26,6 @@ An example showing a (collapsible) form:
 An example with just plain html shown:
 
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_html.png" width="250">
-
-
-Table of contents
-1. [Collapse properties](#collapse-properties)
-2. [Custom types](#custom-types)
-- [Collapsible type](#collapsible-type)
-- [Card type](#card-type)
-3. [Collapsible events](#collapsible-events)
-4. [Collapsible API](#collapsible-api)
-5. [Custom styling](#custom-styling)
 
 # Collapse properties
 
