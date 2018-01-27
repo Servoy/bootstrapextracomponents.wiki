@@ -113,7 +113,7 @@ Returns the card with the given cardId or null when not found.
 | :----- |:------| :--------------------| :---------- |
 | String | cardId | The cardId | Required |
 
-**Returns** void
+**Returns** [card](#card-type)
 
 ## addCollapsible
 
