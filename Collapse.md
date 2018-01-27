@@ -176,4 +176,39 @@ Hides the content of the collapsible at the given index or the first (and maybe 
 
 **Returns** void
 
-# Collapsible API
+# Custom styling
+
+There are several CSS class selectors you can use for fine-grained styling of the collapse component.
+
+| element selector | summary 
+| :--------------| :------------------------ |
+| .bts-extra-collapse                          | the root element |
+| .bts-extra-collapse-collapsible              | the collapsible container |
+| .bts-extra-collapse-header                   | the container holding the header element |
+| .bts-extra-collapse-header-container         | the container holding the header content and collapse icon |
+| .bts-extra-collapse-header-content           | the container holding the header content |
+| .bts-extra-collapse-header-icon              | the icon span |
+| .bts-extra-collapse-collapsible-container    | the container holding one or more collapsible cards |
+| .bts-extra-collapse-card-body                | the container holding a single card or form |
+| .bts-extra-collapse-card-body-container      | the container holding the content of a single card |
+
+Examples
+<pre>
+/* Style all the menu items */
+.svy-sidenav-item {
+    font-size: 12px;
+    color : #444;
+    padding: 8px 15px;
+}
+
+/*Style the menu item in the first level only */
+.svy-sidenav-item.sn-level-1 {
+    font-size: 18px;
+    color: #000;
+}
+
+/* Show a border the the selected item in the first level only */
+.svy-navitem-selected.sn-level-1 {
+    border-left: 3px solid;
+}
+</pre>
