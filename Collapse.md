@@ -175,3 +175,5 @@ Hides the content of the collapsible at the given index or the first (and maybe 
 | Number | collapsibleIndex | The index of the collapsible to hide | Optional |
 
 **Returns** void
+
+# Collapsible API
