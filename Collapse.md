@@ -76,14 +76,18 @@ Card is a component specific javascript type with the following properties:
 | onCollapsibleHidden | event:JSEvent, <br/>collapsible:[collapsible](#collapsible-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
 | onCardClicked | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
 
-# Breadcrumbs API
+# Collapsible API
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [addCrumb](#addCrumb) | crumb:[crumb](#crumb-type) | | Adds the given crumb to the end of the list of crumbs. |
-| [removeLastCrumb](#removeLastCrumb) | | | Removes the last crumb from the component. |
-| [setCrumbs](#setCrumbs) | crumbs:[crumb[]](#crumb-type) | | Sets all crumbs of the component. |
-| [removeCrumbsAfter](#removeCrumbsAfter) | index:Number | | Removes all crumbs after the given index. |
+| [createCollapsible](#createCollapsible) | | collapsible(#collapsible-type) | Creates and returns an new collapsible. |
+| [createCard](#createCard) | | card(#card-type) | Creates and returns an new card. |
+| [getCardById](#getCardById) | cardId:[String] | card(#card-type) | Returns the card with the given cardId. |
+| [addCollapsible](#addCollapsible) | collapsible:[collapsible](#collapsible-type) | | Adds the given collapsible to the component. |
+| [setCollapsibles](#setCollapsibles) | collapsibles:[collapsible[]](#collapsible-type) | | Sets all the collapsible of this component at once |
+| [toggle](#toggle) | [index:[Number]] | | Toggles the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [show](#show) | [index:[Number]] | | Shows (expands) the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [hide](#hide) | [index:[Number]] | | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
 
 ## addCrumb
 
