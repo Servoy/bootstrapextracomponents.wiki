@@ -6,5 +6,5 @@ This screenshot shows two "collapsibles" and the expanded "Collapsible #1" with 
 
 The following screenshot shows a more flexible use case:
 
-<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_accounts.png" width="200">
-<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_form.png" width="200">
+<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_accounts.png" width="250">
+<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_form.png" width="250">
