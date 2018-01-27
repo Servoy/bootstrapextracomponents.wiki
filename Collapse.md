@@ -24,6 +24,7 @@ Table of contents
 ** [Card type](#card-type)
 * [Collapsible events](#collapsible-events)
 * [Collapsible API](#collapsible-api)
+* [Custom styling](#custom-styling)
 
 # Collapse properties
 
@@ -57,11 +58,23 @@ Collapsible is a component specific javascript type with the following propertie
 | collapsedIconName | String | fa fa-2x fa-angle-down | Icon style classes for the icon to be shown when the collapsible is collapsed (set to null to not show an icon) |
 | expandedIconName | String | fa fa-2x fa-angle-up | Icon style classes for the icon to be shown when the collapsible is expanded (set to null to not show an icon) |
 
-# Breadcrumbs events
+## Card type
+
+Card is a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| cardId | String | null | An Id used to identify this card |
+| contentHtml | String | null | Text or custom html to describe the content |
+| styleClass | String | null | Additional style class(es) to control the css of this card |
+
+# Collapsible events
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onCrumbClicked | event:JSEvent, crumb:[crumb](#crumb-type), index:Number | | Fired when a crumb is clicked |
+| onCollapsibleShown | event:JSEvent, collapsible:[collapsible](#collapsible-type), collapsibleIndex:Number | | Fired when a collapsible is expanded (content is revealed) |
+| onCollapsibleHidden | event:JSEvent, collapsible:[collapsible](#collapsible-type), collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
+| onCardClicked | event:JSEvent, card:[card](#card-type), collapsible:[collapsible](#collapsible-type), cardIndex:Number, collapsibleIndex:Number | | Fired when a card is clicked |
 
 # Breadcrumbs API
 
