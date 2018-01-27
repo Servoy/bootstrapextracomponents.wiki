@@ -80,9 +80,9 @@ Card is a component specific javascript type with the following properties:
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [createCollapsible](#createCollapsible) | | collapsible(#collapsible-type) | Creates and returns an new collapsible. |
-| [createCard](#createCard) | | card(#card-type) | Creates and returns an new card. |
-| [getCardById](#getCardById) | cardId:String | card(#card-type) | Returns the card with the given cardId. |
+| [createCollapsible](#createCollapsible) | | [collapsible](#collapsible-type) | Creates and returns an new collapsible. |
+| [createCard](#createCard) | | [card](#card-type) | Creates and returns an new card. |
+| [getCardById](#getCardById) | cardId:String | [card](#card-type) | Returns the card with the given cardId. |
 | [addCollapsible](#addCollapsible) | collapsible:[collapsible](#collapsible-type) | | Adds the given collapsible to the component. |
 | [setCollapsibles](#setCollapsibles) | collapsibles:[collapsible[]](#collapsible-type) | | Sets all the collapsible of this component at once |
 | [toggle](#toggle) | [index:Number] | | Toggles the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
