@@ -181,7 +181,7 @@ Hides the content of the collapsible at the given index or the first (and maybe 
 There are several CSS class selectors you can use for fine-grained styling of the collapse component.
 
 | element selector | summary 
-| :-----------------------| :------------------------ |
+| :-----------------------------| :------------------------ |
 | .bts-extra-collapse                          | the root element |
 | .bts-extra-collapse-collapsible              | the collapsible container |
 | .bts-extra-collapse-header                   | the container holding the header element |
