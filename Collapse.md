@@ -5,8 +5,8 @@ Table of contents
 * [Custom types](#custom-types)
 * [Collapsible type](#collapsible-type)
 * [Card type](#card-type)
-- [Collapsible events](#collapsible-events)
-- [Collapsible API](#collapsible-api)
+* [Collapsible events](#collapsible-events)
+* [Collapsible API](#collapsible-api)
 * [Custom styling](#custom-styling)
 
 In its most simple form it will look like this
