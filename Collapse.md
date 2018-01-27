@@ -7,5 +7,111 @@ This screenshot shows two "collapsibles" and the expanded "Collapsible #1" with 
 The following screenshot shows a more flexible use case:
 
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_accounts.png" width="250">
+
+An example showing a (collapsible) form:
+
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_form.png" width="250">
+
+An example with just plain html shown:
+
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_html.png" width="250">
+
+
+Table of contents
+* [Collapse properties](#collapse-properties)
+* [Custom types](#custom-types)
+** [Collapsible type](#collapsible-type)
+** [Card type](#card-type)
+* [Collapsible events](#collapsible-events)
+* [Collapsible API](#collapsible-api)
+
+# Collapse properties
+
+The component has the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| accordionMode | Boolean | true | When true, only one collapsible at a time can be expanded |
+| collapsibles| [collapsible[]](#collapsible-type) | null | An array of all collapsibles |
+| styleClass | String | null | Additional style class(es) of the component |
+
+# Custom types
+
+The component uses two custom types to describe its model: "collapsible" and "card". The "collapsible" type holds properties of one collapsible block. When the collapsible does not show a form or plain html content, its content is taken from the cards array, which consists of "card" type items.
+
+## Collapsible type
+
+Collapsible is a component specific javascript type with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| collapsableId | String | null | An Id used to identify the collapsible |
+| headerHtml | String | null | Text or custom html to describe the header content |
+| headerStyleClass | String | null | Additional style class(es) to control the css of the header |
+| bodyStyleClass | String | null | Additional style class(es) to control the css of the content |
+| collapsibleHtml | String | null | Text or custom html that is shown in the content when expanded (use one of form, collapsibleHtml or cards to describe the content) |
+| form | Form | null | The form to be shown in the content |
+| isCollapsed | Boolean | true | Whether this collapsible should be visible or not when the component is first shown |
+| cards | [card[]](#card-type) | true | An array of cards to be shown in this collapsible |
+| styleClass | String | null | Additional style class(es) to control the css of this collapsible |
+| collapsedIconName | String | fa fa-2x fa-angle-down | Icon style classes for the icon to be shown when the collapsible is collapsed (set to null to not show an icon) |
+| expandedIconName | String | fa fa-2x fa-angle-up | Icon style classes for the icon to be shown when the collapsible is expanded (set to null to not show an icon) |
+
+# Breadcrumbs events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onCrumbClicked | event:JSEvent, crumb:[crumb](#crumb-type), index:Number | | Fired when a crumb is clicked |
+
+# Breadcrumbs API
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| [addCrumb](#addCrumb) | crumb:[crumb](#crumb-type) | | Adds the given crumb to the end of the list of crumbs. |
+| [removeLastCrumb](#removeLastCrumb) | | | Removes the last crumb from the component. |
+| [setCrumbs](#setCrumbs) | crumbs:[crumb[]](#crumb-type) | | Sets all crumbs of the component. |
+| [removeCrumbsAfter](#removeCrumbsAfter) | index:Number | | Removes all crumbs after the given index. |
+
+## addCrumb
+
+Adds a [crumb](#crumb-type) at the end
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [crumb](#crumb-type) | crumb | The [crumb](#crumb-type) to add | Required |
+
+**Returns** void
+
+## removeLastCrumb
+
+Removes the last crumb
+
+**Params** none
+
+**Returns** void
+
+## setCrumbs
+
+Sets all crumbs
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [crumb[]](#crumb-type) | crumbs | The [crumbs](#crumb-type) to set | Required |
+
+**Returns** void
+
+## removeCrumbsAfter
+
+Removes all crumbs after the given index
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | index | The index after which all crumbs are removed | Required |
+
+**Returns** void
