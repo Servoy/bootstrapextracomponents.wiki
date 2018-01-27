@@ -18,13 +18,13 @@ An example with just plain html shown:
 
 
 Table of contents
-* [Collapse properties](#collapse-properties)
-* [Custom types](#custom-types)
+1. [Collapse properties](#collapse-properties)
+2. [Custom types](#custom-types)
 - [Collapsible type](#collapsible-type)
 - [Card type](#card-type)
-* [Collapsible events](#collapsible-events)
-* [Collapsible API](#collapsible-api)
-* [Custom styling](#custom-styling)
+3. [Collapsible events](#collapsible-events)
+4. [Collapsible API](#collapsible-api)
+5. [Custom styling](#custom-styling)
 
 # Collapse properties
 
