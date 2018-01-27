@@ -20,8 +20,8 @@ An example with just plain html shown:
 Table of contents
 * [Collapse properties](#collapse-properties)
 * [Custom types](#custom-types)
-** [Collapsible type](#collapsible-type)
-** [Card type](#card-type)
+- [Collapsible type](#collapsible-type)
+- [Card type](#card-type)
 * [Collapsible events](#collapsible-events)
 * [Collapsible API](#collapsible-api)
 * [Custom styling](#custom-styling)
