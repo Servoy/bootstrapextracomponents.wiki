@@ -8,3 +8,4 @@ The following screenshot shows a more flexible use case:
 
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_accounts.png" width="250">
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_form.png" width="250">
+<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_html.png" width="250">
