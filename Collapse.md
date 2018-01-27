@@ -182,33 +182,39 @@ There are several CSS class selectors you can use for fine-grained styling of th
 
 | element selector | summary 
 | :-----------------------------| :------------------------ |
-| .bts-extra-collapse                          | the root element |
+| .bts-extra-collapse                          | the root element; this is where the component's styleClass(es) is added when set |
 | .bts-extra-collapse-collapsible              | the collapsible container |
-| .bts-extra-collapse-header                   | the container holding the header element |
+| .bts-extra-collapse-header                   | the container holding the header element; this is where the collapsible's headerStyleClass(es) is added when set |
 | .bts-extra-collapse-header-container         | the container holding the header content and collapse icon |
+| .bts-extra-collapse-header-container.collapsed         | the container holding the header content and collapse icon when collapsed |
 | .bts-extra-collapse-header-content           | the container holding the header content |
 | .bts-extra-collapse-header-icon              | the icon span |
 | .bts-extra-collapse-collapsible-container    | the container holding one or more collapsible cards |
-| .bts-extra-collapse-card-body                | the container holding a single card or form |
-| .bts-extra-collapse-card-body-container      | the container holding the content of a single card |
+| .bts-extra-collapse-card-body                | the container holding a single card or form; this is where the collapsible's bodyStyleClass(es) is added when set |
+| .bts-extra-collapse-card-body-container      | the container holding the content of a single card; this is where a card's styleClass(es) is added when set |
 
-Examples
+Example for this sample
+
+<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_form.png" width="250">
+
 <pre>
-/* Style all the menu items */
-.svy-sidenav-item {
-    font-size: 12px;
-    color : #444;
-    padding: 8px 15px;
+/* Remove margin between the cards */
+.questions > div.bts-extra-collapse-collapsible {
+	margin-bottom: 0px;
 }
 
-/*Style the menu item in the first level only */
-.svy-sidenav-item.sn-level-1 {
-    font-size: 18px;
-    color: #000;
+/* make background light green when expanded and adjust borders */
+.questions-header {
+	background-color: #99DBCF;
+	border-width: 1px 1px 0px 1px;
+	border-color: #99DBCF;
+	color: #000000;
 }
 
-/* Show a border the the selected item in the first level only */
-.svy-navitem-selected.sn-level-1 {
-    border-left: 3px solid;
+/* make background white when collapsed and remove all borders */
+.questions-header.collapsed {
+	background-color: #ffffff;
+	border-width: 0px 0px 0px 0px;
+	color: #000000;
 }
 </pre>
