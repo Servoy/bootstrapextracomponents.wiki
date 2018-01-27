@@ -73,8 +73,8 @@ Card is a component specific javascript type with the following properties:
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | onCollapsibleShown | event:JSEvent, <br/>collapsible:[collapsible](#collapsible-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is expanded (content is revealed) |
-| onCollapsibleHidden | event:JSEvent, collapsible:[collapsible](#collapsible-type), collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
-| onCardClicked | event:JSEvent, card:[card](#card-type), collapsible:[collapsible](#collapsible-type), cardIndex:Number, collapsibleIndex:Number | | Fired when a card is clicked |
+| onCollapsibleHidden | event:JSEvent, <br/>collapsible:[collapsible](#collapsible-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
+| onCardClicked | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
 
 # Breadcrumbs API
 
