@@ -89,46 +89,40 @@ Card is a component specific javascript type with the following properties:
 | [show](#show) | [index:Number] | | Shows (expands) the collapsible at the given index or the first (and maybe only one) if no index is given |
 | [hide](#hide) | [index:Number] | | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
 
-## addCrumb
+## createCollapsible
 
-Adds a [crumb](#crumb-type) at the end
+Creates and returns an new collapsible
 
-**Params**
+**Returns** [collapsible](#collapsible-type)
 
-| Type   | Name  | Description           | Required |
-| :----- |:------| :--------------------| :---------- |
-| [crumb](#crumb-type) | crumb | The [crumb](#crumb-type) to add | Required |
+## createCard
 
-**Returns** void
-
-## removeLastCrumb
-
-Removes the last crumb
+Creates and returns an new card
 
 **Params** none
 
-**Returns** void
+**Returns** [card](#card-type)
 
-## setCrumbs
+## getCardById
 
-Sets all crumbs
-
-**Params**
-
-| Type   | Name  | Description           | Required |
-| :----- |:------| :--------------------| :---------- |
-| [crumb[]](#crumb-type) | crumbs | The [crumbs](#crumb-type) to set | Required |
-
-**Returns** void
-
-## removeCrumbsAfter
-
-Removes all crumbs after the given index
+Returns the card with the given cardId
 
 **Params**
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
-| Number | index | The index after which all crumbs are removed | Required |
+| String | cardId | The cardId | Required |
+
+**Returns** void
+
+## addCollapsible
+
+Adds the given collapsible to the component. The new collapsible will be added after existing ones. Do not use this method to completely fill the component, for that use [setCollapsibles](#setCollapsibles) instead.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [collapsible](#collapsible-type) | collapsible | The collapsible to add | Required |
 
 **Returns** void
