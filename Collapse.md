@@ -105,7 +105,7 @@ Creates and returns an new card
 
 ## getCardById
 
-Returns the card with the given cardId
+Returns the card with the given cardId or null when not found.
 
 **Params**
 
@@ -124,5 +124,53 @@ Adds the given collapsible to the component. The new collapsible will be added a
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
 | [collapsible](#collapsible-type) | collapsible | The collapsible to add | Required |
+
+**Returns** void
+
+## setCollapsibles
+
+Sets all the collapsible of this component at once, possibly replacing existing ones.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| [collapsible[]](#collapsible-type) | collapsibles | The collapsibles to set | Required |
+
+**Returns** void
+
+## toggle
+
+Toggles the state of the collapsible at the given index or the first (and maybe only one) if no index is given. The collapsible array is 0 based.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | collapsibleIndex | The index of the collapsible to toggle | Optional |
+
+**Returns** void
+
+## show
+
+Shows the content of the collapsible at the given index or the first (and maybe only one) if no index is given. The collapsible array is 0 based.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | collapsibleIndex | The index of the collapsible to show | Optional |
+
+**Returns** void
+
+## hide
+
+Hides the content of the collapsible at the given index or the first (and maybe only one) if no index is given. The collapsible array is 0 based.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | collapsibleIndex | The index of the collapsible to hide | Optional |
 
 **Returns** void
