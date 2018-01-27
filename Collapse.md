@@ -193,7 +193,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | .bts-extra-collapse-card-body                | the container holding a single card or form; this is where the collapsible's bodyStyleClass(es) is added when set |
 | .bts-extra-collapse-card-body-container      | the container holding the content of a single card; this is where a card's styleClass(es) is added when set |
 
-Example for this sample
+Example for this sample with component styleClass property set to 'questions' and the collapsible's headerStyleClass set to 'questions-header'
 
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_form.png" width="250">
 
