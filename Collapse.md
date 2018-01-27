@@ -99,6 +99,17 @@ Creates and returns an new collapsible
 
 **Returns** [collapsible](#collapsible-type)
 
+**Example**
+
+<pre>
+var collapsible = component.createCollapsible('Collapsible #1');
+collapsible.collapsableId = 'collapsable1';
+collapsible.cards.push(component.createCard('Card #1', 'card1.1'));
+collapsible.cards.push(component.createCard('Card #2', 'card1.2'));
+collapsible.cards.push(component.createCard('Card #3', 'card1.3'));
+component.addCollapsible(collapsible);
+</pre>
+
 ## createCard
 
 Creates and returns an new card
