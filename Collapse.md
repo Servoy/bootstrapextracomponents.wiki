@@ -1,6 +1,6 @@
 The Collapse component is a collapsible container that can show either some custom html, a form or a number of so called "cards". 
 
-Table of contents
+## Table of contents
 * [Collapse properties](#collapse-properties)
 * [Custom types](#custom-types)
 * [Collapsible type](#collapsible-type)
