@@ -1,4 +1,4 @@
-The Collapse component is a collapsible container that can show either some custom html, a form or a number of so called "cards". 
+The Collapse component is a collapsible container that can show either some custom html, a form or a number of so called "cards". The component can hold several collapsibles and their cards and offers an "accordionMode" property that when true will hide all other collapsibles when one collapsible is expanded.
 
 ## Table of contents
 * [Collapse examples](#collapse-examples)
