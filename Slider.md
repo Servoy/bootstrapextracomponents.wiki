@@ -74,7 +74,7 @@ function formatValue(value, type) {
 
 This function has been entered in designer as a string as shown below:
 
-<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/slider/images/function_developer.png" width="400">
+<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/slider/images/developer_function.png" width="400">
 
 # Custom types
 
