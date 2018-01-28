@@ -58,7 +58,9 @@ The component has the following properties:
 
 Some properties above are named "Function" that take a string with the full function definition. Please not that a function reference to a Servoy function will not work (something like forms.abc.myMethod). 
 
-These functions are sent to the client as such and will execute client side. This reduces the roundtrips to the server. Here is an example of the formattingFunction that will divide each value by 1000 and display values with 1 decimal and a 'k' at the end, while tick values show without decimals:
+These functions are sent to the client as such and will execute client side. This reduces the roundtrips to the server. 
+
+Here is an example of the `formattingFunction` that will divide each value by 1000 and display values with 1 decimal and a 'k' at the end, while tick values show without decimals:
 
 <pre>
 function formatValue(value, type) { 	
@@ -78,6 +80,13 @@ This function has been entered in designer as a string as shown below:
 # Custom types
 
 ## Gradient type
+
+Gradient is a component specific javascript type used for `selectionBarGradient` property the with the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| from | Color | null | the `from` color of the gradient |
+| to | Color | null | the `to` color of the gradient |
 
 # Slider events
 
