@@ -1,4 +1,4 @@
-The Slider component offers simple or range sliders.
+The Slider component offers simple or range sliders. It is based on the [angularjs-slider](https://github.com/angular-slider/angularjs-slider) project.
 
 ## Table of contents
 * [Slider examples](#slider-examples)
@@ -90,6 +90,16 @@ Gradient is a component specific javascript type used for `selectionBarGradient`
 
 # Slider events
 
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onDataChange | oldValue:Object, <br/>newValue:Object, <br/>event:JSEvent | | Called when the dataProvider value changed. Note that depending on the property `dataChangeOnSlideEnd` the onDataChange event is either only fired when the user stops sliding or for each step the users slides over. |
+| onDataChangeHigh | oldValue:Object, <br/>newValue:Object, <br/>event:JSEvent | | Called when the dataProviderHigh value changed. Note that depending on the property `dataChangeOnSlideEnd` the onDataChangeHigh event is either only fired when the user stops sliding or for each step the users slides over. |
+| onSlideStart | event:JSEvent, <br/>value:Object, <br/>highValue:Object, <br/>pointerType:String | | Fired when the user starts sliding. The pointerType provided is either 'value' or 'valueHigh' depending on which slider is dragged when using a range slider |
+| onSlideEnd | event:JSEvent, <br/>value:Object, <br/>highValue:Object, <br/>pointerType:String | | Fired when the user stops sliding. The pointerType provided is either 'value' or 'valueHigh' depending on which slider is dragged when using a range slider |
+
 # Slider API
 
+The slider component currently has no API.
+
 # Custom styling
+
