@@ -3,8 +3,9 @@ The Slider component offers simple or range sliders. It is based on the [angular
 ## Table of contents
 * [Slider examples](#slider-examples)
 * [Slider properties](#slider-properties)
+  * [Function properties](#function-properties)
 * [Custom types](#custom-types)
-* [Gradient type](#gradient-type)
+  * [Gradient type](#gradient-type)
 * [Slider events](#slider-events)
 * [Slider API](#slider-api)
 * [Custom styling](#custom-styling)
