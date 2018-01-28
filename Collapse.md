@@ -1,5 +1,7 @@
 The Collapse component is a collapsible container that can show either some custom html, a form or a number of so called "cards". The component can hold several collapsibles and their cards and offers an "accordionMode" property that when true will hide all other collapsibles when one collapsible is expanded.
 
+Since the nature of this component involves content to flow, it is best suited for responsive layouts in Servoy, although it is not limited to those.
+
 ## Table of contents
 * [Collapse examples](#collapse-examples)
 * [Developer properties view](#developer-properties-view)
