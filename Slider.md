@@ -5,7 +5,7 @@ The Slider component offers simple or range sliders.
 * [Developer properties view](#slider-properties-view)
 * [Slider properties](#slider-properties)
 * [Custom types](#custom-types)
-* [Gradient type](#slider-type)
+* [Gradient type](#gradient-type)
 * [Slider events](#slider-events)
 * [Slider API](#slider-api)
 * [Custom styling](#custom-styling)
@@ -30,47 +30,32 @@ The component has the following properties:
 | enabled | Boolean | true | Set to false to disable the slider. |
 | floor | Number | 0 | Minimum value for a slider |
 | formattingFunction | String | null | Can be given a function code as string that can be used to format numbers client side. The formatting function receives the value to be formatted and the type of value it gets. As value types it can receive one of 'value', 'high' (the high label), 'floor' (the floor label), 'ceil' (the ceil label) or 'tick-value'. It can return any string that will be used to display the given value. |
-| getDataProviderID | Boolean | true | xxx |
-| getDesignTimeProperty | Boolean | true | xxx |
-| getElementType | Boolean | true | xxx |
-| getHeight | Boolean | true | xxx |
-| getLabelForElementName | Boolean | true | xxx |
-| getLabelForElementNames | Boolean | true | xxx |
-| getLocationX | Boolean | true | xxx |
-| getLocationY | Boolean | true | xxx |
-| getName | Boolean | true | xxx |
-| getValueListName | Boolean | true | xxx |
-| getWidth | Boolean | true | xxx |
-| hideLimitLabels | Boolean | true | xxx |
-| hidePointerLabels | Boolean | true | xxx |
-| location | Boolean | true | xxx |
-| logScale | Boolean | true | xxx |
-| maxLimit | Boolean | true | xxx |
-| maxRange | Boolean | true | xxx |
-| minLimit | Boolean | true | xxx |
-| minRange | Boolean | true | xxx |
-| noSwitching | Boolean | true | xxx |
-| numberFormat | Boolean | true | xxx |
-| precision | Boolean | true | xxx |
-| pushRange | Boolean | true | xxx |
-| putClientProperty | Boolean | true | xxx |
-| selectionBarColorFunction | Boolean | true | xxx |
-| selectionBarGradient | Boolean | true | xxx |
-| showOuterSelectionBars | Boolean | true | xxx |
-| showSelectionBar | Boolean | true | xxx |
-| showSelectionBarEnd | Boolean | true | xxx |
-| showTicks | Boolean | true | xxx |
-| showTicksValues | Boolean | true | xxx |
-| size | Boolean | true | xxx |
-| step | Boolean | true | xxx |
-| stepsArray | Boolean | true | xxx |
-| styleClass | Boolean | true | xxx |
-| tickColorFunction | Boolean | true | xxx |
-| ticksArray | Boolean | true | xxx |
-| ticksInterval | Boolean | true | xxx |
-| ticksValuesInterval | Boolean | true | xxx |
-| vertical | Boolean | true | xxx |
-| visible | Boolean | true | xxx |
+| hideLimitLabels | Boolean | false | Set to true to hide min / max labels |
+| hidePointerLabels | Boolean | false | Set to true to hide pointer labels |
+| logScale | Boolean | false | Set to true to use a logarithmic scale to display the slider |
+| maxLimit | Number | null | The maximum value authorized on the slider. |
+| maxRange | Number | null | The maximum range authorized on the slider. Applies to range slider only. |
+| minLimit | Number | null | The minimum value authorized on the slider. |
+| minRange | Number | null | The maximum value authorized on the slider. |
+| noSwitching | Boolean | false | Set to true to prevent to user from switching the min and max handles. Applies to range slider only. |
+| numberFormat | String | null | A Servoy number format that is used to format numbers when a formattingFunction is not provided. |
+| precision | Number | 0 | The precision to display values with. The toFixed() is used internally for this. |
+| pushRange | Boolean | false | Set to true to have a push behavior. When the min handle goes above the max, the max is moved as well (and vice-versa). The range between min and max is defined by the step option (defaults to 1) and can also be override by the minRange option. Applies to range slider only. |
+| selectionBarColorFunction | String | null | Function code as String that returns the current color of the selection bar. If your color won't change, don't use this option but set it through CSS. If the returned color depends on a model value (either dataProvider or dataProviderHigh), you should use the value argument passed to the function. Indeed, when the function is called, there is no certainty that the model has already been updated. The function receives the value and the valueHigh when using range sliders |
+| selectionBarGradient | [gradient](#gradient-type) | null | Use to display the selection bar as a gradient. |
+| showOuterSelectionBars | Boolean | false | Only for range slider. Set to true to visualize in different colour the areas on the left/right (top/bottom for vertical range slider) of selection bar between the handles. |
+| showSelectionBar | Boolean | false | Set to true to always show the selection bar before the slider handle. |
+| showSelectionBarEnd | Boolean | false | Set to true to always show the selection bar after the slider handle. |
+| showTicks | Boolean | false | Set to true to display a tick for each step of the slider. |
+| showTicksValues | Boolean | false | Set to true to display a tick and the step value for each step of the slider. |
+| step | Number | 1 | Step between each value. |
+| stepsArray | Array<*> | null | If you want to display a slider with non linear/number steps. Just pass an array with each slider value and that's it; the floor, ceil and step settings of the slider will be computed automatically. |
+| styleClass | String | null | Additional style class(es) for the slider component. |
+| tickColorFunction | Boolean | true | Function provided as a String that returns the color of a tick. showTicks must be enabled. The function receives the tick value as argument. |
+| ticksArray | Array<Number> | null | Use to display ticks at specific positions. The array contains the index of the ticks that should be displayed. For example, [0, 1, 5] will display a tick for the first, second and sixth values. |
+| ticksInterval | Number | null | Number of steps between each tick to display ticks at intermediate positions. |
+| ticksValuesInterval | Number | null | Number of steps between each tick to display tick values at intermediate positions. |
+| vertical | Boolean | false | Set to true to display the slider vertically. The slider will take the full height of its parent. Changing this value at runtime is not currently supported. |
 
 # Custom types
 
