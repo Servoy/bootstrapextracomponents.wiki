@@ -2,6 +2,7 @@ The Collapse component is a collapsible container that can show either some cust
 
 ## Table of contents
 * [Collapse examples](#collapse-examples)
+* [Developer properties view](#developer-properties-view)
 * [Collapse properties](#collapse-properties)
 * [Custom types](#custom-types)
 * [Collapsible type](#collapsible-type)
@@ -29,6 +30,12 @@ An example showing a (collapsible) form:
 An example with just plain html shown:
 
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_html.png" width="250">
+
+# Developer properties view
+
+In Servoy Developer, the Collapse component appears in the Properties panel as follows:
+
+<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/developer.png">
 
 # Collapse properties
 
