@@ -37,6 +37,8 @@ In Servoy Developer, the Collapse component appears in the Properties panel as f
 
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/developer.png">
 
+The example shows a collapse component with two collapsibles, the first one having three cards. To add a collapsible, either select the collapsible to insert below at or hit and hit the little plus icon or use the plus icon when selecting the collapsibles node to add a new collapsible at index 0.
+
 # Collapse properties
 
 The component has the following properties:
