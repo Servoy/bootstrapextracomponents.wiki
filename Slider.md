@@ -57,6 +57,25 @@ The component has the following properties:
 | ticksValuesInterval | Number | null | Number of steps between each tick to display tick values at intermediate positions. |
 | vertical | Boolean | false | Set to true to display the slider vertically. The slider will take the full height of its parent. Changing this value at runtime is not currently supported. |
 
+## Function properties
+
+Some properties above are named "Function" that take a string. These functions are sent to the client as such and will execute client side. This reduces the roundtrips to the server. Here is an example of the formattingFunction:
+
+<pre>
+function formatValue(value, type) { 	
+	value = value / 1000;
+	if (type === 'value' || type === 'high') {
+		return numberFormat(value, '#,###.0') + 'k'; 
+	} else {
+		return numberFormat(value, '#,###') + 'k'; 
+	}
+}
+</pre>
+
+This function has been entered in designer as a string as shown below:
+
+<img src="https://github.com/Servoy/bootstrapextracomponents/wiki/slider/images/developer_function.png" width="400">
+
 # Custom types
 
 ## Gradient type
