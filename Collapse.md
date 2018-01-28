@@ -18,7 +18,7 @@ In its most simple form it will look like this
 
 This screenshot shows two "collapsibles" and the expanded "Collapsible #1" with three simple cards.
 
-The following screenshot shows a more flexible use case:
+The following screenshot shows a more flexible use case using some custom css, header and card content html:
 
 <img src="https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_accounts.png" width="250">
 
