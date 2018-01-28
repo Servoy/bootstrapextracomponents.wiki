@@ -2,7 +2,6 @@ The Slider component offers simple or range sliders.
 
 ## Table of contents
 * [Slider examples](#slider-examples)
-* [Developer properties view](#slider-properties-view)
 * [Slider properties](#slider-properties)
 * [Custom types](#custom-types)
 * [Gradient type](#gradient-type)
@@ -11,8 +10,6 @@ The Slider component offers simple or range sliders.
 * [Custom styling](#custom-styling)
 
 # Slider examples
-
-# Developer properties view
 
 # Slider properties
 
