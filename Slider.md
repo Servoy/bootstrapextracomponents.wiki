@@ -59,7 +59,9 @@ The component has the following properties:
 
 ## Function properties
 
-Some properties above are named "Function" that take a string. These functions are sent to the client as such and will execute client side. This reduces the roundtrips to the server. Here is an example of the formattingFunction:
+Some properties above are named "Function" that take a string with the full function definition. Please not that a function reference to a Servoy function will not work (something like forms.abc.myMethod). 
+
+These functions are sent to the client as such and will execute client side. This reduces the roundtrips to the server. Here is an example of the formattingFunction that will divide each value by 1000 and display values with 1 decimal and a 'k' at the end, while tick values show without decimals:
 
 <pre>
 function formatValue(value, type) { 	
