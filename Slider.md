@@ -48,6 +48,7 @@ The component has the following properties:
 | showTicksValues | Boolean | false | Set to true to display a tick and the step value for each step of the slider. |
 | step | Number | 1 | Step between each value. |
 | stepsArray | Array<*> | null | If you want to display a slider with non linear/number steps. Just pass an array with each slider value and that's it; the floor, ceil and step settings of the slider will be computed automatically. |
+| stepsValueList | ValueList | null | If you want to provide all the steps with display and real values, you can provide a value list to provide step values (realValues) and step labels (displayValues).
 | styleClass | String | null | Additional style class(es) for the slider component. |
 | tickColorFunction | Boolean | true | Function provided as a String that returns the color of a tick. showTicks must be enabled. The function receives the tick value as argument. |
 | ticksArray | Array<Number> | null | Use to display ticks at specific positions. The array contains the index of the ticks that should be displayed. For example, [0, 1, 5] will display a tick for the first, second and sixth values. |
