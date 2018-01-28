@@ -104,3 +104,13 @@ The slider component currently has no API.
 
 # Custom styling
 
+The Slider component consists of one `<div>` containing the slider element. The outer div has the `bts-extra-slider-container` class attached, while the slider itself can be addressed using the `bts-extra-slider` class and/or the ones that were set via the styleClass property.
+
+To address single items of the slider, these classes can be used:
+
+| element selector | summary 
+| :---------------------- | :------ |
+| .bts-extra-slider .rz-bar                          | the slider bar |
+| .bts-extra-slider .rz-pointer              | the pointer |
+| .bts-extra-slider .rz-tick                   | a tick |
+| .bts-extra-slider .rz-bubble         | a label bubble |
