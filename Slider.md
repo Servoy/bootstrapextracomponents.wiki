@@ -110,7 +110,19 @@ Gradient is a component specific javascript type used for `selectionBarGradient`
 
 # Slider API
 
-The slider component currently has no API.
+The slider component currently has only API method:
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| [refresh](#refresh) | | void | Re-renders the slider. |
+
+## refresh
+
+Re-renders the slider.
+
+**Params** none
+
+**Returns** none
 
 # Custom styling
 
