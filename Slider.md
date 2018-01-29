@@ -26,6 +26,8 @@ The component has the following properties:
 | draggableRange | Boolean | false | When set to true and using a range slider, the range can be dragged by the selection bar. Applies to range slider only. |
 | draggableRangeOnly | Boolean | false | Same as draggableRange but the slider range can't be changed. Applies to range slider only. |
 | enabled | Boolean | true | Set to false to disable the slider. |
+| enforceRange | Boolean | true | Set to true to round the value and valueHigh to the slider range even when modified from outside the slider. When set to false, if the model values are modified from outside the slider, they are not rounded but they are still rendered properly on the slider. |
+| enforceStep | Boolean | true | Set to true to force the value to be rounded to the step, even when modified from the outside.. When set to false, if the model values are modified from outside the slider, they are not rounded and can be between two steps. |
 | floor | Number | 0 | Minimum value for a slider |
 | formattingFunction | String | null | Can be given a function code as string that can be used to format numbers client side. The formatting function receives the value to be formatted and the type of value it gets. As value types it can receive one of 'value', 'high' (the high label), 'floor' (the floor label), 'ceil' (the ceil label) or 'tick-value'. It can return any string that will be used to display the given value. |
 | hideLimitLabels | Boolean | false | Set to true to hide min / max labels |
