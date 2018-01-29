@@ -12,6 +12,10 @@ The Slider component offers simple or range sliders. It is based on the [angular
 
 # Slider examples
 
+Here is a screenshot of a form with a few sliders in action:
+
+![Slider screenshot](https://github.com/Servoy/bootstrapextracomponents/wiki/slider/images/examples.png)
+
 # Slider properties
 
 The component has the following properties:
