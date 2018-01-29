@@ -29,7 +29,7 @@ The component has the following properties:
 | enforceRange | Boolean | true | Set to true to round the value and valueHigh to the slider range even when modified from outside the slider. When set to false, if the model values are modified from outside the slider, they are not rounded but they are still rendered properly on the slider. |
 | enforceStep | Boolean | true | Set to true to force the value to be rounded to the step, even when modified from the outside.. When set to false, if the model values are modified from outside the slider, they are not rounded and can be between two steps. |
 | floor | Number | 0 | Minimum value for a slider |
-| formattingFunction | String | null | Can be given a function code as string that can be used to format numbers client side. The formatting function receives the value to be formatted and the type of value it gets. As value types it can receive one of 'value', 'high' (the high label), 'floor' (the floor label), 'ceil' (the ceil label) or 'tick-value'. It can return any string that will be used to display the given value. |
+| formattingFunction | String | null | Can be given a function code as string that can be used to format numbers client side. The formatting function receives the value to be formatted and the type of value it gets. As value types it can receive one of 'value', 'high' (the high label), 'floor' (the floor label), 'ceil' (the ceil label) or 'tick-value'. It can return any string that will be used to display the given value. See [Function properties](#function-properties) on how to provide a function. |
 | hideLimitLabels | Boolean | false | Set to true to hide min / max labels |
 | hidePointerLabels | Boolean | false | Set to true to hide pointer labels |
 | logScale | Boolean | false | Set to true to use a logarithmic scale to display the slider |
@@ -39,11 +39,11 @@ The component has the following properties:
 | minRange | Number | null | The maximum value authorized on the slider. |
 | noSwitching | Boolean | false | Set to true to prevent to user from switching the min and max handles. Applies to range slider only. |
 | numberFormat | String | null | A Servoy number format that is used to format numbers when a formattingFunction is not provided. |
-| pointerColorFunction | Boolean | true | Function provided as a String that returns the color of a tick. The function receives the value and pointerType (either `value` or `high`) as argument. _If your color won't change, don't use this option but set it through CSS._ |
+| pointerColorFunction | Boolean | true | Function provided as a String that returns the color of a tick. The function receives the value and pointerType (either `value` or `high`) as argument. _If your color won't change, don't use this option but set it through CSS._  See [Function properties](#function-properties) on how to provide a function. |
 | precision | Number | 0 | The precision to display values with. The toFixed() is used internally for this. |
 | pushRange | Boolean | false | Set to true to have a push behavior. When the min handle goes above the max, the max is moved as well (and vice-versa). The range between min and max is defined by the step option (defaults to 1) and can also be override by the minRange option. Applies to range slider only. |
 | rightToLeft | Boolean | false | Set to true to show graphs right to left. If vertical is true it will be from top to bottom and left / right arrow functions reversed. |
-| selectionBarColorFunction | String | null | Function code as String that returns the current color of the selection bar. _If your color won't change, don't use this option but set it through CSS._ If the returned color depends on a model value (either dataProvider or dataProviderHigh), you should use the value argument passed to the function. Indeed, when the function is called, there is no certainty that the model has already been updated. The function receives the value and the valueHigh when using range sliders |
+| selectionBarColorFunction | String | null | Function code as String that returns the current color of the selection bar. _If your color won't change, don't use this option but set it through CSS._ If the returned color depends on a model value (either dataProvider or dataProviderHigh), you should use the value argument passed to the function. Indeed, when the function is called, there is no certainty that the model has already been updated. The function receives the value and the valueHigh when using range sliders. See [Function properties](#function-properties) on how to provide a function. |
 | selectionBarGradient | [gradient](#gradient-type) | null | Use to display the selection bar as a gradient. |
 | showOuterSelectionBars | Boolean | false | Only for range slider. Set to true to visualize in different colour the areas on the left/right (top/bottom for vertical range slider) of selection bar between the handles. |
 | showSelectionBar | Boolean | false | Set to true to always show the selection bar before the slider handle. |
@@ -54,10 +54,12 @@ The component has the following properties:
 | stepsArray | Array<*> | null | If you want to display a slider with non linear/number steps. Just pass an array with each slider value and that's it; the floor, ceil and step settings of the slider will be computed automatically. |
 | stepsValueList | ValueList | null | If you want to provide all the steps with display and real values, you can provide a value list to provide step values (realValues) and step labels (displayValues).
 | styleClass | String | null | Additional style class(es) for the slider component. |
-| tickColorFunction | Boolean | true | Function provided as a String that returns the color of a tick. showTicks must be enabled. The function receives the tick value as argument. |
+| tickColorFunction | Boolean | true | Function provided as a String that returns the color of a tick. showTicks must be enabled. The function receives the tick value as argument. See [Function properties](#function-properties) on how to provide a function. |
 | ticksArray | Array<Number> | null | Use to display ticks at specific positions. The array contains the index of the ticks that should be displayed. For example, [0, 1, 5] will display a tick for the first, second and sixth values. |
+| ticksTooltipFunction | String | null | Used to display a tooltip when a tick is hovered. Set to a function as string that returns the tooltip content for a given value. See [Function properties](#function-properties) on how to provide a function. |
 | ticksInterval | Number | null | Number of steps between each tick to display ticks at intermediate positions. |
 | ticksValuesInterval | Number | null | Number of steps between each tick to display tick values at intermediate positions. |
+| ticksValuesTooltipFunction | String| null | Same as _ticksTooltipFunction_ but for ticks values. See [Function properties](#function-properties) on how to provide a function. |
 | vertical | Boolean | false | Set to true to display the slider vertically. The slider will take the full height of its parent. Changing this value at runtime is not currently supported. |
 
 ## Function properties
