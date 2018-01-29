@@ -59,3 +59,15 @@ Simple rating component that can render any font-awesome icon as rating symbol
 Switch component (alternative to checkboxes and radio buttons)
 
 ![Switch](https://cloud.githubusercontent.com/assets/7150474/26816814/421ea9f0-4a59-11e7-9269-384d340c1ce5.PNG)
+
+## [Slider](https://github.com/Servoy/bootstrapextracomponents/wiki/Slider)
+
+Slider component
+
+![Slider](https://github.com/Servoy/bootstrapextracomponents/wiki/slider/images/examples.png)
+
+## [Collapse](https://github.com/Servoy/bootstrapextracomponents/wiki/Collapse)
+
+Collapse components can render a number of collapsible containers which either show a form, some custom HTML or draw their content from a number of so called "cards".
+
+![Collapse](https://github.com/Servoy/bootstrapextracomponents/wiki/collapse/images/collapse_accounts.png)
