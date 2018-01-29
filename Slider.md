@@ -77,6 +77,8 @@ function formatValue(value, type) {
 }
 </pre>
 
+**Note:** the example method above calls a method `numberFormat` which formats a number with the given Servoy format. This method is always present client side and can be called by any function provided to the component.
+
 This function has been entered in designer as a string as shown below:
 
 ![Developer function](https://github.com/Servoy/bootstrapextracomponents/wiki/slider/images/developer_function.png)
