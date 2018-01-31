@@ -73,6 +73,8 @@ Collapsible is a component specific javascript type with the following propertie
 | styleClass | String | null | Additional style class(es) to control the css of this collapsible |
 | collapsedIconName | String | fa fa-2x fa-angle-down | Icon style classes for the icon to be shown when the collapsible is collapsed (set to null to not show an icon) |
 | expandedIconName | String | fa fa-2x fa-angle-up | Icon style classes for the icon to be shown when the collapsible is expanded (set to null to not show an icon) |
+| minResponsiveHeight | int | null | The minimum height of the form shown. Only used when a responsive form is set on the collapsible's form property. |
+| maxResponsiveHeight | int | null | The maximum height of the form shown. Only used when a responsive form is set on the collapsible's form property. |
 
 ## Card type
 
@@ -82,6 +84,9 @@ Card is a component specific javascript type with the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | cardId | String | null | An Id used to identify this card |
 | contentHtml | String | null | Text or custom html to describe the content |
+| form | Form | null | The form to be shown in the content of this card |
+| minResponsiveHeight | int | null | The minimum height of the form shown. Only used when a responsive form is set on the card's form property. |
+| maxResponsiveHeight | int | null | The maximum height of the form shown. Only used when a responsive form is set on the card's form property. |
 | styleClass | String | null | Additional style class(es) to control the css of this card |
 
 # Collapsible events
