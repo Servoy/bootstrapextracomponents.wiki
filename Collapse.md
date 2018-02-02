@@ -103,8 +103,12 @@ Card is a component specific javascript type with the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [createCollapsible](#createCollapsible) | | [collapsible](#collapsible-type) | Creates and returns an new collapsible. |
 | [createCard](#createCard) | | [card](#card-type) | Creates and returns an new card. |
+| [getCard](#getCard) | index:Number, [collapsibleIndex:Number] | [card](#card-type) | Returns the card with the given index. If no collapsibleIndex is provided, the first (and maybe only) collapsible will be used. |
 | [getCardById](#getCardById) | cardId:String | [card](#card-type) | Returns the card with the given cardId. |
 | [addCollapsible](#addCollapsible) | collapsible:[collapsible](#collapsible-type) | | Adds the given collapsible to the component. |
+| [getCollapsible](#getCollapsible) | collapsibleIndex:Number | [collapsible](#collapsible-type) | Returns the collapsible with the given index (0 based) or the first (and maybe only) when no index is provided. |
+| [getCollapsibleById](#getCollapsibleById) | collapsibleId:String | [collapsible](#collapsible-type) | Returns the collapsible with the given ID |
+| [isCollapsed](#isCollapsed) | collapsibleIndex:Number | Boolean | Returns whether the collapsible at the given index (or the first one if no index is provided) is collapsed |
 | [setCollapsibles](#setCollapsibles) | collapsibles:[collapsible[]](#collapsible-type) | | Sets all the collapsible of this component at once |
 | [toggle](#toggle) | [index:Number] | | Toggles the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
 | [show](#show) | [index:Number] | | Shows (expands) the collapsible at the given index or the first (and maybe only one) if no index is given |
@@ -135,6 +139,19 @@ Creates and returns an new card
 
 **Returns** [card](#card-type)
 
+## getCard
+
+Returns the card with the given index or null when not found.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | cardIndex | the index of the card to get (0 based) | Required |
+| Number | collapsibleIndex | if not given, the first collapsible is used | Optional |
+
+**Returns** [card](#card-type)
+
 ## getCardById
 
 Returns the card with the given cardId or null when not found.
@@ -157,7 +174,41 @@ Adds the given collapsible to the component. The new collapsible will be added a
 | :----- |:------| :--------------------| :---------- |
 | [collapsible](#collapsible-type) | collapsible | The collapsible to add | Required |
 
-**Returns** void
+## getCollapsible
+
+Returns the collapsible with the given index (0 based).
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | collapsibleIndex | if not given, the first collapsible is used | Optional |
+
+**Returns** [collapsible](#collapsible-type)
+
+## getCollapsibleById
+
+Returns the collapsible with the given ID.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| String | collapsibleId | if not given, the first collapsible is used | Required |
+
+**Returns** [collapsible](#collapsible-type)
+
+## isCollapsed
+
+Returns whether the collapsible at the given index (or the first one if no index is provided) is collapsed.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| String | collapsibleIndex | if not given, the first collapsible is used | Optional |
+
+**Returns** Boolean
 
 ## setCollapsibles
 
