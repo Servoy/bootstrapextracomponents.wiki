@@ -116,7 +116,14 @@ Card is a component specific javascript type with the following properties:
 
 ## createCollapsible
 
-Creates and returns an new collapsible
+Creates a new collapsible that can be added to the Collapse component using `addCollapsible `or `setCollapsibles`.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| String | headerHtml | the collapsibles header text or html | Optional |
+| String | collapsibleId | if not given, a random number will be generated | Optional |
 
 **Returns** [collapsible](#collapsible-type)
 
@@ -133,7 +140,9 @@ component.addCollapsible(collapsible);
 
 ## createCard
 
-Creates and returns an new card
+Creates and returns a new card
+
+**Params**
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
