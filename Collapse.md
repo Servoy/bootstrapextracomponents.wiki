@@ -135,7 +135,11 @@ component.addCollapsible(collapsible);
 
 Creates and returns an new card
 
-**Params** none
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| String | textOrHtml | the content's text or html | Optional |
+| String | cardId | if not given, a random number will be generated | Optional |
+| String | styleClass | style class for this card | Optional |
 
 **Returns** [card](#card-type)
 
